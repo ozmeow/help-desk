@@ -1,0 +1,2096 @@
+{
+    "openapi": "3.0.3",
+    "info": {
+        "title": "Help Desk API",
+        "version": "v1",
+        "description": "REST API внутренней системы заявок АХО.\n\nТокен: `POST /api/v1/token/` с `username` и `password`. Справа сверху нажмите **Authorize** и вставьте access_token в bearerAuth."
+    },
+    "paths": {
+        "/api/v1/me": {
+            "get": {
+                "operationId": "me_retrieve",
+                "tags": [
+                    "me"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Me"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/notifications": {
+            "get": {
+                "operationId": "notifications_list",
+                "parameters": [
+                    {
+                        "name": "page",
+                        "required": false,
+                        "in": "query",
+                        "description": "A page number within the paginated result set.",
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "tags": [
+                    "notifications"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PaginatedNotificationList"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/reference/assignees": {
+            "get": {
+                "operationId": "reference_assignees_list",
+                "tags": [
+                    "reference"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/Assignee"
+                                    }
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/reference/buildings": {
+            "get": {
+                "operationId": "reference_buildings_list",
+                "tags": [
+                    "reference"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/Building"
+                                    }
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/reference/buildings/{building_id}/floors": {
+            "get": {
+                "operationId": "reference_buildings_floors_list",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "building_id",
+                        "schema": {
+                            "type": "string",
+                            "format": "uuid"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "reference"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/Floor"
+                                    }
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/reference/categories": {
+            "get": {
+                "operationId": "reference_categories_list",
+                "description": "id категории передаётся в POST /tickets как category_id.",
+                "summary": "Категории заявок",
+                "tags": [
+                    "Catalog"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/Category"
+                                    }
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/reference/floors/{floor_id}/rooms": {
+            "get": {
+                "operationId": "reference_floors_rooms_list",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "floor_id",
+                        "schema": {
+                            "type": "string",
+                            "format": "uuid"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "reference"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/Room"
+                                    }
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/reference/ticket-types": {
+            "get": {
+                "operationId": "reference_ticket_types_list",
+                "description": "1 — аварийная, 2 — обслуживание.",
+                "summary": "Типы заявок",
+                "tags": [
+                    "Catalog"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/TicketType"
+                                    }
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/tickets": {
+            "get": {
+                "operationId": "tickets_list",
+                "summary": "Список заявок",
+                "parameters": [
+                    {
+                        "name": "page",
+                        "required": false,
+                        "in": "query",
+                        "description": "A page number within the paginated result set.",
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "in": "query",
+                        "name": "status",
+                        "schema": {
+                            "type": "string",
+                            "enum": [
+                                "ASSIGNED",
+                                "CLOSED",
+                                "DONE",
+                                "IN_PROGRESS",
+                                "NEW",
+                                "POSTPONED"
+                            ]
+                        },
+                        "description": "Фильтр: NEW, ASSIGNED, IN_PROGRESS, DONE, CLOSED, POSTPONED."
+                    }
+                ],
+                "tags": [
+                    "Tickets"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PaginatedTicketList"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            },
+            "post": {
+                "operationId": "tickets_create",
+                "summary": "Создать заявку",
+                "tags": [
+                    "Tickets"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CreateTicketRequestRequest"
+                            },
+                            "examples": {
+                                "Обслуживание": {
+                                    "value": {
+                                        "ticket_type_id": 2,
+                                        "category_id": "00000000-0000-0000-0000-000000000001",
+                                        "room_id": "00000000-0000-0000-0000-000000000002",
+                                        "title": "Заменить лампы по графику",
+                                        "description": "Плановая замена в лектории",
+                                        "priority": "NORMAL"
+                                    }
+                                },
+                                "Аварийная": {
+                                    "value": {
+                                        "ticket_type_id": 1,
+                                        "category_id": "00000000-0000-0000-0000-000000000001",
+                                        "room_id": "00000000-0000-0000-0000-000000000002",
+                                        "title": "Искрит щиток",
+                                        "description": "Пахнет гарью у щитка на 1 этаже"
+                                    }
+                                }
+                            }
+                        },
+                        "application/x-www-form-urlencoded": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CreateTicketRequestRequest"
+                            }
+                        },
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CreateTicketRequestRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "201": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Ticket"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/tickets/{id}": {
+            "get": {
+                "operationId": "tickets_retrieve",
+                "summary": "Заявка",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "id",
+                        "schema": {
+                            "type": "string",
+                            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "Tickets"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TicketDetail"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            },
+            "delete": {
+                "operationId": "tickets_destroy",
+                "summary": "Логически удалить заявку (только заявитель, статус NEW)",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "id",
+                        "schema": {
+                            "type": "string",
+                            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "Tickets"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "204": {
+                        "description": "No response body"
+                    },
+                    "409": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TicketConflict"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/tickets/{id}/assign": {
+            "post": {
+                "operationId": "tickets_assign_create",
+                "description": "Только диспетчер или администратор. id исполнителя возьмите из GET /api/v1/reference/assignees.",
+                "summary": "Назначить исполнителя",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "id",
+                        "schema": {
+                            "type": "string",
+                            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "Tickets"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AssignTicketRequest"
+                            },
+                            "examples": {
+                                "Назначить": {
+                                    "value": {
+                                        "assignee_id": "00000000-0000-0000-0000-000000000001"
+                                    }
+                                }
+                            }
+                        },
+                        "application/x-www-form-urlencoded": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AssignTicketRequest"
+                            }
+                        },
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AssignTicketRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TicketDetail"
+                                }
+                            }
+                        },
+                        "description": ""
+                    },
+                    "409": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TicketConflict"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/tickets/{id}/comments": {
+            "get": {
+                "operationId": "tickets_comments_list",
+                "summary": "Комментарии заявки",
+                "parameters": [
+                    {
+                        "in": "query",
+                        "name": "channel",
+                        "schema": {
+                            "type": "string",
+                            "enum": [
+                                "internal",
+                                "public"
+                            ],
+                            "default": "public"
+                        },
+                        "description": "Общий чат доступен по умолчанию. Внутренний чат — после назначения, для диспетчера, администратора и текущего исполнителя."
+                    },
+                    {
+                        "in": "path",
+                        "name": "id",
+                        "schema": {
+                            "type": "string",
+                            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "Tickets"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/PublicComment"
+                                    }
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            },
+            "post": {
+                "operationId": "tickets_comments_create",
+                "summary": "Добавить комментарий",
+                "parameters": [
+                    {
+                        "in": "query",
+                        "name": "channel",
+                        "schema": {
+                            "type": "string",
+                            "enum": [
+                                "internal",
+                                "public"
+                            ],
+                            "default": "public"
+                        },
+                        "description": "Общий чат доступен по умолчанию. Внутренний чат — после назначения, для диспетчера, администратора и текущего исполнителя."
+                    },
+                    {
+                        "in": "path",
+                        "name": "id",
+                        "schema": {
+                            "type": "string",
+                            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "Tickets"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CreateCommentRequestRequest"
+                            }
+                        },
+                        "application/x-www-form-urlencoded": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CreateCommentRequestRequest"
+                            }
+                        },
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CreateCommentRequestRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "201": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PublicComment"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/tickets/{id}/priority": {
+            "post": {
+                "operationId": "tickets_priority_create",
+                "description": "Диспетчер или администратор может изменить приоритет до передачи заявки на приёмку.",
+                "summary": "Изменить приоритет",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "id",
+                        "schema": {
+                            "type": "string",
+                            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "Tickets"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ChangePriorityRequest"
+                            }
+                        },
+                        "application/x-www-form-urlencoded": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ChangePriorityRequest"
+                            }
+                        },
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ChangePriorityRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TicketDetail"
+                                }
+                            }
+                        },
+                        "description": ""
+                    },
+                    "409": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TicketConflict"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/tickets/{id}/reopen": {
+            "post": {
+                "operationId": "tickets_reopen_create",
+                "summary": "Вернуть заявку из DONE",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "id",
+                        "schema": {
+                            "type": "string",
+                            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "Tickets"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ReopenTicketRequest"
+                            },
+                            "examples": {
+                                "Переоткрыть": {
+                                    "value": {
+                                        "comment": "Проверить повторно"
+                                    }
+                                }
+                            }
+                        },
+                        "application/x-www-form-urlencoded": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ReopenTicketRequest"
+                            }
+                        },
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ReopenTicketRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TicketDetail"
+                                }
+                            }
+                        },
+                        "description": ""
+                    },
+                    "409": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TicketConflict"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/tickets/{id}/status": {
+            "post": {
+                "operationId": "tickets_status_create",
+                "summary": "Сменить статус",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "id",
+                        "schema": {
+                            "type": "string",
+                            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "Tickets"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ChangeStatusRequest"
+                            },
+                            "examples": {
+                                "ВРаботу": {
+                                    "value": {
+                                        "status": "IN_PROGRESS"
+                                    },
+                                    "summary": "В работу"
+                                },
+                                "Выполнена": {
+                                    "value": {
+                                        "status": "DONE",
+                                        "comment": "Лампы заменены"
+                                    }
+                                }
+                            }
+                        },
+                        "application/x-www-form-urlencoded": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ChangeStatusRequest"
+                            }
+                        },
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ChangeStatusRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TicketDetail"
+                                }
+                            }
+                        },
+                        "description": ""
+                    },
+                    "409": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TicketConflict"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/token/": {
+            "post": {
+                "operationId": "token_create",
+                "description": "Password grant: `username` и `password`. Обновление: `refresh_token`.",
+                "summary": "Получить JWT",
+                "tags": [
+                    "Auth"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/TokenRequestRequest"
+                            },
+                            "examples": {
+                                "Заявитель": {
+                                    "value": {
+                                        "username": "peer",
+                                        "password": "password"
+                                    }
+                                },
+                                "Админ": {
+                                    "value": {
+                                        "username": "desk-admin",
+                                        "password": "password"
+                                    }
+                                },
+                                "ОбновитьТокен": {
+                                    "value": {
+                                        "refresh_token": "<refresh_token>"
+                                    },
+                                    "summary": "Обновить токен"
+                                }
+                            }
+                        },
+                        "application/x-www-form-urlencoded": {
+                            "schema": {
+                                "$ref": "#/components/schemas/TokenRequestRequest"
+                            }
+                        },
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/TokenRequestRequest"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/TokenResponse"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/users": {
+            "get": {
+                "operationId": "users_list",
+                "tags": [
+                    "users"
+                ],
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/UserAdmin"
+                                    }
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        },
+        "/api/v1/users/{user_id}": {
+            "patch": {
+                "operationId": "users_partial_update",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "user_id",
+                        "schema": {
+                            "type": "string",
+                            "format": "uuid"
+                        },
+                        "required": true
+                    }
+                ],
+                "tags": [
+                    "users"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/UserRoleRequest"
+                            }
+                        },
+                        "application/x-www-form-urlencoded": {
+                            "schema": {
+                                "$ref": "#/components/schemas/UserRoleRequest"
+                            }
+                        },
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/UserRoleRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    },
+                    {
+                        "cookieAuth": []
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/UserAdmin"
+                                }
+                            }
+                        },
+                        "description": ""
+                    }
+                }
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "AssignTicketRequest": {
+                "type": "object",
+                "properties": {
+                    "assignee_id": {
+                        "type": "string",
+                        "format": "uuid"
+                    }
+                },
+                "required": [
+                    "assignee_id"
+                ]
+            },
+            "Assignee": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "email": {
+                        "type": "string",
+                        "format": "email",
+                        "readOnly": true
+                    },
+                    "first_name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Имя"
+                    },
+                    "last_name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Фамилия"
+                    }
+                },
+                "required": [
+                    "email",
+                    "first_name",
+                    "id",
+                    "last_name"
+                ]
+            },
+            "AvailableActionsEnum": {
+                "enum": [
+                    "COMMENT",
+                    "INTERNAL_COMMENT",
+                    "ASSIGN",
+                    "SET_PRIORITY",
+                    "START",
+                    "FINISH",
+                    "POSTPONE",
+                    "RESUME",
+                    "CLOSE",
+                    "REOPEN"
+                ],
+                "type": "string",
+                "description": "* `COMMENT` - Comment\n* `INTERNAL_COMMENT` - Internal Comment\n* `ASSIGN` - Assign\n* `SET_PRIORITY` - Set Priority\n* `START` - Start\n* `FINISH` - Finish\n* `POSTPONE` - Postpone\n* `RESUME` - Resume\n* `CLOSE` - Close\n* `REOPEN` - Reopen"
+            },
+            "Building": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "code": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Код"
+                    },
+                    "name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Название"
+                    }
+                },
+                "required": [
+                    "code",
+                    "id",
+                    "name"
+                ]
+            },
+            "Category": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "code": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Код"
+                    },
+                    "name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Название"
+                    }
+                },
+                "required": [
+                    "code",
+                    "id",
+                    "name"
+                ]
+            },
+            "ChangePriorityRequest": {
+                "type": "object",
+                "properties": {
+                    "priority": {
+                        "$ref": "#/components/schemas/PriorityEnum"
+                    }
+                },
+                "required": [
+                    "priority"
+                ]
+            },
+            "ChangeStatusRequest": {
+                "type": "object",
+                "properties": {
+                    "status": {
+                        "$ref": "#/components/schemas/TicketStatusEnum"
+                    },
+                    "comment": {
+                        "type": "string",
+                        "default": "",
+                        "description": "При переходе в DONE обязателен комментарий о выполненной работе.",
+                        "maxLength": 5000
+                    }
+                },
+                "required": [
+                    "status"
+                ]
+            },
+            "CreateCommentRequestRequest": {
+                "type": "object",
+                "properties": {
+                    "body": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 5000
+                    }
+                },
+                "required": [
+                    "body"
+                ]
+            },
+            "CreateTicketRequestRequest": {
+                "type": "object",
+                "properties": {
+                    "ticket_type_id": {
+                        "type": "integer",
+                        "description": "1 — аварийная, 2 — обслуживание. Список: GET /reference/ticket-types."
+                    },
+                    "category_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "description": "Категория из GET /reference/categories."
+                    },
+                    "room_id": {
+                        "type": "string",
+                        "format": "uuid"
+                    },
+                    "title": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 200
+                    },
+                    "description": {
+                        "type": "string",
+                        "default": "",
+                        "maxLength": 10000
+                    },
+                    "priority": {
+                        "allOf": [
+                            {
+                                "$ref": "#/components/schemas/PriorityEnum"
+                            }
+                        ],
+                        "description": "LOW, NORMAL или HIGH. Если не указан: обслуживание — NORMAL, авария — HIGH.\n\n* `LOW` - LOW\n* `NORMAL` - NORMAL\n* `HIGH` - HIGH"
+                    },
+                    "template_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "nullable": true,
+                        "description": "Поле совместимости. Сервер пропускает переданное значение.",
+                        "deprecated": true
+                    }
+                },
+                "required": [
+                    "category_id",
+                    "room_id",
+                    "ticket_type_id",
+                    "title"
+                ]
+            },
+            "EventTypeEnum": {
+                "enum": [
+                    "TICKET_ASSIGNED",
+                    "TICKET_NEEDS_ASSIGNMENT",
+                    "TICKET_STATUS_CHANGED",
+                    "TICKET_RETURNED",
+                    "PUBLIC_COMMENT",
+                    "INTERNAL_COMMENT"
+                ],
+                "type": "string",
+                "description": "* `TICKET_ASSIGNED` - Заявка назначена\n* `TICKET_NEEDS_ASSIGNMENT` - Нужно назначить исполнителя\n* `TICKET_STATUS_CHANGED` - Статус заявки изменён\n* `TICKET_RETURNED` - Заявка возвращена в работу\n* `PUBLIC_COMMENT` - Публичный комментарий\n* `INTERNAL_COMMENT` - Сообщение внутреннего чата"
+            },
+            "Floor": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "code": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Код"
+                    },
+                    "name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Название"
+                    },
+                    "building_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "title": "Корпус",
+                        "readOnly": true
+                    }
+                },
+                "required": [
+                    "building_id",
+                    "code",
+                    "id",
+                    "name"
+                ]
+            },
+            "Me": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "email": {
+                        "type": "string",
+                        "format": "email",
+                        "readOnly": true
+                    },
+                    "phone": {
+                        "type": "string",
+                        "readOnly": true,
+                        "nullable": true
+                    },
+                    "last_name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Фамилия"
+                    },
+                    "first_name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Имя"
+                    },
+                    "middle_name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "nullable": true
+                    },
+                    "requester_kind": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Тип заявителя"
+                    },
+                    "roles": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/UserRoleEnum"
+                        },
+                        "readOnly": true
+                    }
+                },
+                "required": [
+                    "email",
+                    "first_name",
+                    "id",
+                    "last_name",
+                    "middle_name",
+                    "phone",
+                    "requester_kind",
+                    "roles"
+                ]
+            },
+            "Notification": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "ticket_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "title": "Заявка",
+                        "readOnly": true
+                    },
+                    "event_type": {
+                        "allOf": [
+                            {
+                                "$ref": "#/components/schemas/EventTypeEnum"
+                            }
+                        ],
+                        "readOnly": true,
+                        "title": "Событие"
+                    },
+                    "title": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Заголовок"
+                    },
+                    "body": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Текст"
+                    },
+                    "is_read": {
+                        "type": "boolean",
+                        "readOnly": true,
+                        "title": "Прочитано"
+                    },
+                    "created_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "readOnly": true,
+                        "title": "Создано"
+                    }
+                },
+                "required": [
+                    "body",
+                    "created_at",
+                    "event_type",
+                    "id",
+                    "is_read",
+                    "ticket_id",
+                    "title"
+                ]
+            },
+            "PaginatedNotificationList": {
+                "type": "object",
+                "required": [
+                    "items",
+                    "page",
+                    "total"
+                ],
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/Notification"
+                        }
+                    },
+                    "page": {
+                        "type": "integer",
+                        "minimum": 1
+                    },
+                    "total": {
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                }
+            },
+            "PaginatedTicketList": {
+                "type": "object",
+                "required": [
+                    "items",
+                    "page",
+                    "total"
+                ],
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/Ticket"
+                        }
+                    },
+                    "page": {
+                        "type": "integer",
+                        "minimum": 1
+                    },
+                    "total": {
+                        "type": "integer",
+                        "minimum": 0
+                    }
+                }
+            },
+            "PriorityEnum": {
+                "enum": [
+                    "LOW",
+                    "NORMAL",
+                    "HIGH"
+                ],
+                "type": "string",
+                "description": "* `LOW` - LOW\n* `NORMAL` - NORMAL\n* `HIGH` - HIGH"
+            },
+            "PublicComment": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "ticket_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "title": "Заявка",
+                        "readOnly": true
+                    },
+                    "author_user_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "author_role": {
+                        "allOf": [
+                            {
+                                "$ref": "#/components/schemas/UserRoleEnum"
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "body": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Текст"
+                    },
+                    "created_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "readOnly": true,
+                        "title": "Создан"
+                    }
+                },
+                "required": [
+                    "author_role",
+                    "author_user_id",
+                    "body",
+                    "created_at",
+                    "id",
+                    "ticket_id"
+                ]
+            },
+            "ReopenTicketRequest": {
+                "type": "object",
+                "properties": {
+                    "comment": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 5000
+                    }
+                },
+                "required": [
+                    "comment"
+                ]
+            },
+            "Room": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "code": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Код"
+                    },
+                    "name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Название"
+                    },
+                    "floor_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "title": "Этаж",
+                        "readOnly": true
+                    }
+                },
+                "required": [
+                    "code",
+                    "floor_id",
+                    "id",
+                    "name"
+                ]
+            },
+            "Ticket": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "code": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Код"
+                    },
+                    "requester_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "title": "Заявитель",
+                        "readOnly": true
+                    },
+                    "room_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "title": "Помещение",
+                        "readOnly": true
+                    },
+                    "category_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "nullable": true,
+                        "title": "Категория",
+                        "readOnly": true
+                    },
+                    "ticket_type_id": {
+                        "type": "integer",
+                        "readOnly": true
+                    },
+                    "title": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Название"
+                    },
+                    "description": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Описание"
+                    },
+                    "current_status": {
+                        "allOf": [
+                            {
+                                "$ref": "#/components/schemas/TicketStatusEnum"
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "status": {
+                        "allOf": [
+                            {
+                                "$ref": "#/components/schemas/TicketStatusEnum"
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "priority": {
+                        "allOf": [
+                            {
+                                "$ref": "#/components/schemas/PriorityEnum"
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "requester": {
+                        "$ref": "#/components/schemas/TicketRequester"
+                    },
+                    "assignee_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "nullable": true
+                    },
+                    "created_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "readOnly": true,
+                        "title": "Создана"
+                    },
+                    "updated_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "readOnly": true,
+                        "title": "Обновлена"
+                    },
+                    "closed_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "readOnly": true,
+                        "nullable": true,
+                        "title": "Закрыта"
+                    }
+                },
+                "required": [
+                    "category_id",
+                    "closed_at",
+                    "code",
+                    "created_at",
+                    "current_status",
+                    "description",
+                    "id",
+                    "priority",
+                    "requester_id",
+                    "room_id",
+                    "status",
+                    "ticket_type_id",
+                    "title",
+                    "updated_at"
+                ]
+            },
+            "TicketConflict": {
+                "type": "object",
+                "properties": {
+                    "code": {
+                        "type": "string"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "details": {
+                        "type": "object",
+                        "additionalProperties": {}
+                    },
+                    "trace_id": {
+                        "type": "string",
+                        "format": "uuid"
+                    }
+                },
+                "required": [
+                    "code",
+                    "details",
+                    "message",
+                    "trace_id"
+                ]
+            },
+            "TicketDetail": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "code": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Код"
+                    },
+                    "requester_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "title": "Заявитель",
+                        "readOnly": true
+                    },
+                    "room_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "title": "Помещение",
+                        "readOnly": true
+                    },
+                    "category_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "nullable": true,
+                        "title": "Категория",
+                        "readOnly": true
+                    },
+                    "ticket_type_id": {
+                        "type": "integer",
+                        "readOnly": true
+                    },
+                    "title": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Название"
+                    },
+                    "description": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Описание"
+                    },
+                    "current_status": {
+                        "allOf": [
+                            {
+                                "$ref": "#/components/schemas/TicketStatusEnum"
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "status": {
+                        "allOf": [
+                            {
+                                "$ref": "#/components/schemas/TicketStatusEnum"
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "priority": {
+                        "allOf": [
+                            {
+                                "$ref": "#/components/schemas/PriorityEnum"
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "requester": {
+                        "$ref": "#/components/schemas/TicketRequester"
+                    },
+                    "assignee_id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "nullable": true
+                    },
+                    "created_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "readOnly": true,
+                        "title": "Создана"
+                    },
+                    "updated_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "readOnly": true,
+                        "title": "Обновлена"
+                    },
+                    "closed_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "readOnly": true,
+                        "nullable": true,
+                        "title": "Закрыта"
+                    },
+                    "location_label": {
+                        "type": "string",
+                        "readOnly": true
+                    },
+                    "public_comments": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/PublicComment"
+                        },
+                        "readOnly": true
+                    },
+                    "available_actions": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/AvailableActionsEnum"
+                        },
+                        "readOnly": true
+                    }
+                },
+                "required": [
+                    "available_actions",
+                    "category_id",
+                    "closed_at",
+                    "code",
+                    "created_at",
+                    "current_status",
+                    "description",
+                    "id",
+                    "location_label",
+                    "priority",
+                    "public_comments",
+                    "requester_id",
+                    "room_id",
+                    "status",
+                    "ticket_type_id",
+                    "title",
+                    "updated_at"
+                ]
+            },
+            "TicketRequester": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "email": {
+                        "type": "string",
+                        "format": "email",
+                        "readOnly": true
+                    },
+                    "first_name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Имя"
+                    },
+                    "last_name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Фамилия"
+                    },
+                    "phone": {
+                        "type": "string",
+                        "nullable": true,
+                        "readOnly": true
+                    }
+                },
+                "required": [
+                    "email",
+                    "first_name",
+                    "id",
+                    "last_name",
+                    "phone"
+                ]
+            },
+            "TicketStatusEnum": {
+                "enum": [
+                    "NEW",
+                    "ASSIGNED",
+                    "IN_PROGRESS",
+                    "DONE",
+                    "CLOSED",
+                    "POSTPONED"
+                ],
+                "type": "string",
+                "description": "* `NEW` - NEW\n* `ASSIGNED` - ASSIGNED\n* `IN_PROGRESS` - IN_PROGRESS\n* `DONE` - DONE\n* `CLOSED` - CLOSED\n* `POSTPONED` - POSTPONED"
+            },
+            "TicketType": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "readOnly": true,
+                        "title": "Код API"
+                    },
+                    "code": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Код"
+                    },
+                    "name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Название"
+                    }
+                },
+                "required": [
+                    "code",
+                    "id",
+                    "name"
+                ]
+            },
+            "TokenRequestRequest": {
+                "type": "object",
+                "properties": {
+                    "username": {
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "password": {
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "refresh_token": {
+                        "type": "string",
+                        "minLength": 1
+                    }
+                }
+            },
+            "TokenResponse": {
+                "type": "object",
+                "properties": {
+                    "access_token": {
+                        "type": "string"
+                    },
+                    "refresh_token": {
+                        "type": "string"
+                    },
+                    "token_type": {
+                        "type": "string"
+                    },
+                    "expires_in": {
+                        "type": "integer"
+                    },
+                    "refresh_expires_in": {
+                        "type": "integer"
+                    },
+                    "scope": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "access_token",
+                    "expires_in",
+                    "token_type"
+                ]
+            },
+            "UserAdmin": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "format": "uuid",
+                        "readOnly": true
+                    },
+                    "email": {
+                        "type": "string",
+                        "format": "email",
+                        "readOnly": true
+                    },
+                    "phone": {
+                        "type": "string",
+                        "readOnly": true,
+                        "nullable": true
+                    },
+                    "last_name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Фамилия"
+                    },
+                    "first_name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Имя"
+                    },
+                    "middle_name": {
+                        "type": "string",
+                        "readOnly": true,
+                        "nullable": true
+                    },
+                    "requester_kind": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Тип заявителя"
+                    },
+                    "roles": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/UserRoleEnum"
+                        },
+                        "readOnly": true
+                    },
+                    "username": {
+                        "type": "string",
+                        "readOnly": true,
+                        "title": "Имя пользователя",
+                        "description": "Обязательное поле. Не более 150 символов. Только буквы, цифры и символы @/./+/-/_."
+                    },
+                    "is_active": {
+                        "type": "boolean",
+                        "readOnly": true,
+                        "title": "Активный",
+                        "description": "Отметьте, если пользователь должен считаться активным. Уберите эту отметку вместо удаления учётной записи."
+                    }
+                },
+                "required": [
+                    "email",
+                    "first_name",
+                    "id",
+                    "is_active",
+                    "last_name",
+                    "middle_name",
+                    "phone",
+                    "requester_kind",
+                    "roles",
+                    "username"
+                ]
+            },
+            "UserRoleEnum": {
+                "enum": [
+                    "REQUESTER",
+                    "ASSIGNEE",
+                    "DISPATCHER",
+                    "AHO_HEAD",
+                    "ADMIN"
+                ],
+                "type": "string",
+                "description": "* `REQUESTER` - REQUESTER\n* `ASSIGNEE` - ASSIGNEE\n* `DISPATCHER` - DISPATCHER\n* `AHO_HEAD` - AHO_HEAD\n* `ADMIN` - ADMIN"
+            },
+            "UserRoleRequest": {
+                "type": "object",
+                "properties": {
+                    "role": {
+                        "allOf": [
+                            {
+                                "$ref": "#/components/schemas/UserRoleEnum"
+                            }
+                        ],
+                        "minLength": 1
+                    }
+                },
+                "required": [
+                    "role"
+                ]
+            }
+        },
+        "securitySchemes": {
+            "bearerAuth": {
+                "type": "http",
+                "scheme": "bearer",
+                "bearerFormat": "JWT"
+            },
+            "cookieAuth": {
+                "type": "apiKey",
+                "in": "cookie",
+                "name": "sessionid"
+            }
+        }
+    }
+}

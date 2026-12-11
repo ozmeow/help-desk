@@ -1,0 +1,41 @@
+<frame id="119:1204" name="Frame 26" x="-5408" y="11451" width="402" height="874">
+  <rounded-rectangle id="182:4386" name="Rectangle 48" x="23" y="458" width="356" height="316" />
+  <instance id="119:1205" name="Group 8" x="0" y="788" width="402" height="86" />
+  <vector id="119:1208" name="Rectangle 39" x="15" y="-21" width="372" height="154" />
+  <instance id="119:1209" name="Status bar - iPhone" x="0" y="0" width="402" height="65" />
+  <instance id="119:1210" name="Индикатор iOS" x="0" y="852" width="402" height="22" />
+  <text id="119:1214" name="Новая заявка" x="125" y="56" width="152" height="35" />
+  <frame id="182:4385" name="Frame 37" x="15" y="91" width="372" height="281">
+    <frame id="174:3821" name="Group 9" x="0" y="-17" width="372" height="363">
+      <vector id="174:3822" name="Rectangle 37" x="372" y="-17" width="372" height="363" />
+    </frame>
+    <text id="159:3530" name="КАТЕГОРИЯ ПРОБЛЕМЫ" x="32" y="14" width="148.85475158691406" height="10.12612533569336" />
+    <instance id="182:4143" name="Category Кондиционер" x="27" y="138" width="98" height="88" />
+    <instance id="182:4157" name="Category Помещения" x="137" y="138" width="98" height="88" />
+    <instance id="182:4172" name="Category Другое" x="247" y="138" width="98" height="88" />
+    <instance id="182:4187" name="Category Электро" x="27" y="38" width="98" height="88" />
+    <instance id="182:4197" name="Category Вода" x="137" y="38" width="98" height="88" />
+    <instance id="182:4207" name="Category Отопление" x="247" y="38" width="98" height="88" />
+  </frame>
+  <text id="251:9249" name="ТИП ЗАЯВКИ" x="47" y="334.3825988769531" width="126" height="12.664008140563965" />
+  <vector id="251:9250" name="Vector" x="47" y="357.408935546875" width="318" height="41.34357452392578" />
+  <text id="251:9251" name="Аварийная" x="62" y="368.4215393066406" width="211" height="16.177921295166016" />
+  <frame id="182:4368" name="Form card" x="40" y="470.5383605957031" width="321" height="292.9887390136719">
+    <text id="182:4371" name="ОПИСАНИЕ" x="47" y="470.5383605957031" width="126" height="14.016036987304688" />
+    <text id="182:4453" name="ЛОКАЦИЯ" x="47" y="546.6253967285156" width="126" height="14.016036987304688" />
+    <vector id="182:4372" name="Vector" x="43" y="492.5635681152344" width="318" height="45.75748062133789" />
+    <vector id="182:4454" name="Vector" x="43" y="574.6575012207031" width="318" height="45.75748062133789" />
+    <text id="182:4373" name="Не охлаждает в переговорной" x="57" y="506.4896545410156" width="211" height="17.905101776123047" />
+    <text id="182:4455" name="Корпус Б, 3 этаж, каб. 310" x="57" y="588.5835876464844" width="211" height="17.905101776123047" />
+    <text id="182:4374" name="ПРИОРИТЕТ" x="43" y="636.7285461425781" width="74" height="13.926190376281738" />
+    <instance id="501:4411" name="Frame 72" x="43" y="658.6125793457031" width="74" height="33.82074737548828" />
+    <instance id="501:4418" name="Frame 73" x="123" y="658.6125793457031" width="74" height="33.82074737548828" />
+    <instance id="501:4432" name="Frame 75" x="203" y="658.6125793457031" width="74" height="33.82074737548828" />
+    <instance id="501:4425" name="Frame 74" x="283" y="658.6125793457031" width="74" height="33.82074737548828" />
+    <vector id="182:4383" name="Vector" x="40" y="709.8121643066406" width="318" height="53.71530532836914" />
+    <symbol id="212:5866" name="Component 8" x="40" y="709.0000305175781" width="318" height="53.653846740722656" />
+  </frame>
+  <frame id="477:2192" name="Group" x="329" y="508" width="16" height="16">
+    <frame id="477:2193" name="Frame" x="329" y="508" width="16" height="16" />
+  </frame>
+</frame>

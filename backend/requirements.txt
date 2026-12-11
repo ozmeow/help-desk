@@ -1,0 +1,7 @@
+Django>=6.1,<6.2
+djangorestframework>=3.18.0,<3.19.0
+drf-spectacular>=0.30,<0.31
+mozilla-django-oidc>=4.0
+PyJWT[crypto]>=2.10,<3
+psycopg[binary]>=3.2
+python-dotenv>=1.0

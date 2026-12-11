@@ -1,0 +1,167 @@
+{
+  "realm": "helpdesk",
+  "displayName": "HELP 21",
+  "loginTheme": "help21",
+  "internationalizationEnabled": true,
+  "supportedLocales": ["ru"],
+  "defaultLocale": "ru",
+  "enabled": true,
+  "sslRequired": "none",
+  "registrationAllowed": true,
+  "loginWithEmailAllowed": true,
+  "verifyEmail": true,
+  "smtpServer": {
+    "host": "mailpit",
+    "port": "1025",
+    "from": "noreply@helpdesk.local",
+    "fromDisplayName": "Help Desk",
+    "ssl": "false",
+    "starttls": "false",
+    "auth": "false"
+  },
+  "attributes": {
+    "frontendUrl": "http://localhost:8080"
+  },
+  "roles": {
+    "realm": [
+      {"name": "requester", "description": "Заявитель"},
+      {"name": "assignee", "description": "Исполнитель"},
+      {"name": "dispatcher", "description": "Диспетчер"},
+      {"name": "aho_head", "description": "Руководитель АХО"},
+      {"name": "admin", "description": "Администратор"}
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "helpdesk",
+      "name": "Help Desk",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "secret": "dev-helpdesk-secret",
+      "clientAuthenticatorType": "client-secret",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "frontchannelLogout": true,
+      "fullScopeAllowed": true,
+      "redirectUris": [
+        "http://127.0.0.1:8000/api/v1/callback/",
+        "http://localhost:8000/api/v1/callback/",
+        "http://127.0.0.1:5173/api/v1/callback/",
+        "http://localhost:5173/api/v1/callback/"
+      ],
+      "webOrigins": [
+        "http://127.0.0.1:8000",
+        "http://localhost:8000",
+        "http://127.0.0.1:5173",
+        "http://localhost:5173"
+      ],
+      "attributes": {
+        "post.logout.redirect.uris": "http://127.0.0.1:8000/##http://localhost:8000/##http://127.0.0.1:5173/##http://localhost:5173/"
+      },
+      "protocolMappers": [
+        {
+          "name": "realm-roles",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usermodel-realm-role-mapper",
+          "consentRequired": false,
+          "config": {
+            "multivalued": "true",
+            "userinfo.token.claim": "true",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "claim.name": "realm_access.roles",
+            "jsonType.label": "String"
+          }
+        },
+        {
+          "name": "client-audience",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "consentRequired": false,
+          "config": {
+            "included.client.audience": "helpdesk",
+            "id.token.claim": "false",
+            "access.token.claim": "true"
+          }
+        }
+      ],
+      "defaultClientScopes": ["web-origins", "acr", "profile", "roles", "email"],
+      "optionalClientScopes": ["address", "phone", "offline_access"]
+    }
+  ],
+  "users": [
+    {
+      "username": "peer",
+      "email": "peer@example.ru",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Иван",
+      "lastName": "Иванов",
+      "credentials": [
+        {"type": "password", "value": "password", "temporary": false}
+      ],
+      "realmRoles": ["requester"]
+    },
+    {
+      "username": "desk-admin",
+      "email": "desk-admin@example.ru",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Админ",
+      "lastName": "Helpdesk",
+      "credentials": [
+        {"type": "password", "value": "password", "temporary": false}
+      ],
+      "realmRoles": ["admin"]
+    },
+    {
+      "username": "dispatcher",
+      "email": "dispatcher@example.ru",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Дарья",
+      "lastName": "Диспетчерова",
+      "credentials": [
+        {"type": "password", "value": "password", "temporary": false}
+      ],
+      "realmRoles": ["dispatcher"]
+    },
+    {
+      "username": "worker",
+      "email": "worker@example.ru",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Олег",
+      "lastName": "Сидоров",
+      "credentials": [
+        {"type": "password", "value": "password", "temporary": false}
+      ],
+      "realmRoles": ["assignee"]
+    },
+    {
+      "username": "anna",
+      "email": "anna@example.ru",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Анна",
+      "lastName": "Соколова",
+      "credentials": [
+        {"type": "password", "value": "password", "temporary": false}
+      ],
+      "realmRoles": ["requester"]
+    },
+    {
+      "username": "electrician",
+      "email": "electrician@example.ru",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Павел",
+      "lastName": "Электриков",
+      "credentials": [
+        {"type": "password", "value": "password", "temporary": false}
+      ],
+      "realmRoles": ["assignee"]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+from config.pagination import HelpDeskPagination as TicketPageNumberPagination

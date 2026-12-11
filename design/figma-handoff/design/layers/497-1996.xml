@@ -1,0 +1,155 @@
+<frame id="497:1996" name="09 · Диспетчер / Внутренний чат" x="-2410" y="14158" width="402" height="874">
+  <frame id="497:2830" name="Заявки под нижней панелью" x="0" y="0" width="402" height="874">
+    <frame id="497:2831" name="Шапка админ-панели" x="0" y="0" width="402" height="312">
+      <vector id="497:2832" name="Белая шапка-пазл" x="15" y="0" width="372" height="312" />
+      <instance id="497:2833" name="Строка состояния iPhone" x="0" y="0" width="402" height="65" />
+      <text id="497:2834" name="Админ-панель" x="118.5" y="62" width="165" height="35" />
+      <frame id="497:2835" name="Новые" x="93" y="109" width="84" height="62">
+        <vector id="497:2836" name="Vector" x="0" y="0" width="84" height="62" />
+        <text id="497:2837" name="0" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+        <text id="497:2838" name="Новые" x="2" y="36" width="82" height="11" />
+      </frame>
+      <frame id="497:2839" name="В процессе" x="207" y="109" width="84" height="62">
+        <vector id="497:2840" name="Vector" x="0" y="0" width="84" height="62" />
+        <text id="497:2841" name="3" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+        <text id="497:2842" name="В процессе" x="2" y="36" width="82" height="11" />
+      </frame>
+      <frame id="497:2843" name="Завершено" x="93" y="194" width="84" height="62">
+        <vector id="497:2844" name="Vector" x="0" y="0" width="84" height="62" />
+        <text id="497:2845" name="19" x="28" y="8" width="28" height="28" />
+        <text id="497:2846" name="Завершено" x="2" y="36" width="82" height="11" />
+      </frame>
+      <frame id="497:2847" name="Отклонено" x="207" y="194" width="84" height="62">
+        <vector id="497:2848" name="Vector" x="0" y="0" width="84" height="62" />
+        <text id="497:2849" name="4" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+        <text id="497:2850" name="Отклонено" x="2" y="36" width="82" height="11" />
+      </frame>
+    </frame>
+    <frame id="497:2851" name="Список заявок" x="15" y="262" width="372" height="526">
+      <frame id="497:2869" name="Заявка № 20" x="0" y="126" width="372" height="165">
+        <vector id="497:2870" name="Контур карточки-пазла" x="0" y="0" width="372" height="168.99998474121094" />
+        <text id="497:2871" name="Заявка № 20" x="20" y="40.5" width="90" height="20" />
+        <text id="497:2872" name="Протечка кулера в зоне кухни" x="19" y="79" width="334" height="16" />
+        <frame id="497:2873" name="Дата" x="24" y="116.98583984375" width="16" height="16" />
+        <text id="497:2875" name="06.06.2026" x="50" y="119.9892578125" width="55" height="12" />
+        <frame id="497:2876" name="Низкий" x="117" y="111" width="69" height="25">
+          <text id="497:2877" name="Низкий" x="16" y="6.5" width="37" height="12" />
+        </frame>
+        <frame id="497:2878" name="В работе" x="196" y="111" width="69" height="25">
+          <text id="497:2879" name="В работе" x="12" y="6.5" width="45" height="12" />
+        </frame>
+        <frame id="497:2880" name="Комментарии" x="313" y="104" width="46" height="44">
+          <frame id="497:2881" name="Иконка комментариев" x="13" y="12" width="20" height="20" />
+        </frame>
+        <frame id="516:2326" name="Открыть заявку" x="233" y="30.5" width="121" height="40">
+          <text id="516:2327" name="Открыть заявку →" x="17" y="13" width="104" height="14" />
+        </frame>
+      </frame>
+      <frame id="497:2897" name="Заявка № 18" x="0" y="384" width="372" height="165">
+        <vector id="497:2898" name="Контур карточки-пазла" x="0" y="0" width="372" height="168.99998474121094" />
+        <text id="497:2899" name="Заявка № 18" x="20" y="40.5" width="90" height="20" />
+        <text id="497:2900" name="Замена перегоревших ламп в коридоре" x="19" y="76" width="334" height="16" />
+        <frame id="497:2901" name="Дата" x="24" y="116.98583984375" width="16" height="16" />
+        <text id="497:2903" name="06.06.2026" x="50" y="119.9892578125" width="55" height="12" />
+        <frame id="497:2904" name="Средний" x="117" y="110" width="69" height="25">
+          <text id="497:2905" name="Средний" x="12" y="6.5" width="45" height="12" />
+        </frame>
+        <frame id="497:2906" name="Отклонено" x="193" y="110" width="68" height="27">
+          <text id="497:2907" name="Отклонено" x="6.5" y="7.5" width="55" height="12" />
+        </frame>
+        <frame id="497:2908" name="Комментарии" x="313" y="105" width="46" height="44">
+          <frame id="497:2909" name="Иконка комментариев" x="13" y="12" width="20" height="20" />
+        </frame>
+        <frame id="516:2328" name="Открыть заявку" x="233" y="30.5" width="121" height="40">
+          <text id="516:2329" name="Открыть заявку →" x="17" y="13" width="104" height="14" />
+        </frame>
+      </frame>
+      <frame id="497:2883" name="Заявка № 19" x="0" y="258" width="372" height="165">
+        <vector id="497:2884" name="Контур карточки-пазла" x="372" y="0" width="372" height="165" />
+        <text id="497:2885" name="Заявка № 19" x="18" y="32.244140625" width="90" height="20" />
+        <text id="497:2886" name="Настройка доступа по пропуску в серверную" x="19" y="74" width="334" height="16" />
+        <frame id="497:2887" name="Дата" x="25" y="113" width="16" height="16" />
+        <text id="497:2889" name="06.06.2026" x="52" y="116" width="55" height="12" />
+        <frame id="497:2890" name="Средний" x="117" y="111" width="69" height="25">
+          <text id="497:2891" name="Средний" x="12" y="6.5" width="45" height="12" />
+        </frame>
+        <frame id="497:2892" name="Завершено" x="193" y="111" width="69" height="27">
+          <text id="497:2893" name="Завершено" x="6" y="7.5" width="57" height="12" />
+        </frame>
+        <frame id="497:2894" name="Комментарии" x="312" y="101" width="46" height="44">
+          <frame id="497:2895" name="Иконка комментариев" x="13" y="12" width="20" height="20" />
+        </frame>
+        <frame id="516:2330" name="Открыть заявку" x="233" y="22.244140625" width="121" height="40">
+          <text id="516:2331" name="Открыть заявку →" x="17" y="13" width="104" height="14" />
+        </frame>
+      </frame>
+      <frame id="497:2852" name="Заявка № 21" x="0" y="0" width="372" height="165">
+        <vector id="497:2853" name="Контур карточки-пазла" x="372" y="0" width="372" height="165" />
+        <text id="497:2854" name="Заявка № 21" x="18" y="32.244140625" width="90" height="20" />
+        <frame id="497:2855" name="Открыть заявку" x="233" y="22.244140625" width="121" height="40">
+          <text id="497:2856" name="Открыть заявку →" x="17" y="13" width="104" height="14" />
+        </frame>
+        <text id="497:2857" name="Не работает кондиционер в переговорной 304" x="19" y="71" width="334" height="16" />
+        <frame id="497:2858" name="Дата" x="24" y="111" width="16" height="16" />
+        <text id="497:2860" name="06.06.2026" x="50" y="113" width="55" height="12" />
+        <frame id="497:2861" name="Высокий" x="114" y="105" width="69" height="25">
+          <text id="497:2862" name="Высокий" x="12" y="6.5" width="45" height="12" />
+        </frame>
+        <frame id="497:2863" name="В работе" x="190" y="105" width="69" height="25">
+          <text id="497:2864" name="В работе" x="12" y="6.5" width="45" height="12" />
+        </frame>
+        <frame id="497:2865" name="Комментарии" x="312" y="99" width="46" height="44">
+          <frame id="497:2866" name="Иконка комментариев" x="13" y="12" width="20" height="20" />
+        </frame>
+        <text id="497:2868" name="Срок до 08:21" x="136" y="36.244140625" width="71" height="13" />
+      </frame>
+    </frame>
+    <instance id="497:2911" name="Таб-бар · Заявки" x="0" y="788" width="393" height="86" />
+    <instance id="497:2933" name="Домашний индикатор" x="0" y="852" width="402" height="22" />
+  </frame>
+  <frame id="497:2936" name="Затемнение" x="0" y="0" width="402" height="874" />
+  <frame id="497:2937" name="Панель комментариев" x="0" y="225" width="402" height="649">
+    <frame id="497:2938" name="Ручка панели" x="177" y="14" width="40" height="6" />
+    <text id="497:3215" name="Комментарии" x="20" y="32" width="127" height="21" />
+    <text id="497:3216" name="Заявка № 21 · Кондиционер в переговорной 304" x="20" y="56" width="312" height="15" />
+    <frame id="497:3217" name="К списку заявок" x="337" y="32" width="36" height="36">
+      <rounded-rectangle id="497:3218" name="Поверхность" x="337" y="32" width="36" height="36" />
+      <frame id="497:3219" name="x" x="347" y="42" width="16" height="16" />
+    </frame>
+    <frame id="497:3222" name="Общий чат" x="20" y="91" width="173" height="43">
+      <text id="497:3223" name="Общий чат" x="53.5" y="14" width="66" height="15" />
+    </frame>
+    <frame id="497:3224" name="Внутренний чат" x="203" y="91" width="179" height="43">
+      <text id="497:3225" name="Внутренний чат" x="51.5" y="14" width="96" height="15" />
+      <frame id="497:3226" name="Замок" x="29.5" y="13" width="16" height="16" />
+    </frame>
+    <frame id="497:3230" name="Кто видит сообщения" x="20" y="144" width="362" height="48">
+      <frame id="497:3231" name="Замок" x="13" y="16" width="16" height="16" />
+      <text id="497:3235" name="Только диспетчер и исполнитель" x="43" y="8" width="202" height="16" />
+      <text id="497:3236" name="Сообщения не видны заявителю." x="43" y="26" width="305" height="14" />
+    </frame>
+    <text id="497:3237" name="6 июня 2026" x="166" y="211" width="70" height="14" />
+    <frame id="497:3238" name="Сообщение · Диспетчер" x="62" y="242" width="320" height="97">
+      <frame id="497:3239" name="Автор и время" x="15" y="12" width="290" height="15">
+        <text id="497:3240" name="Диспетчер" x="0" y="0" width="67" height="15" />
+        <text id="497:3241" name="06:22" x="262" y="1.5" width="28" height="12" />
+      </frame>
+      <text id="497:3242" name="Иван, проверьте кондиционер в переговорной 304. Сообщите, если нужен доступ в помещение." x="15" y="34" width="290" height="51" />
+    </frame>
+    <frame id="497:3243" name="Сообщение · Иван Петров · исполнитель" x="20" y="351" width="320" height="80">
+      <frame id="497:3244" name="Автор и время" x="15" y="12" width="290" height="15">
+        <text id="497:3245" name="Иван Петров · исполнитель" x="0" y="0" width="165" height="15" />
+        <text id="497:3246" name="06:23" x="261" y="1.5" width="29" height="12" />
+      </frame>
+      <text id="497:3247" name="Принял, поднимаюсь на 3 этаж. По результатам напишу сюда." x="15" y="34" width="290" height="34" />
+    </frame>
+    <frame id="497:3248" name="Линия над полем ввода" x="0" y="556" width="402" height="1" />
+    <frame id="497:3249" name="Поле комментария" x="20" y="571" width="301" height="47">
+      <text id="497:3250" name="Написать во внутренний чат…" x="13" y="15" width="193" height="16" />
+    </frame>
+    <frame id="497:3251" name="Отправить комментарий" x="331" y="571" width="51" height="47">
+      <instance id="497:3252" name="Отправить" x="15" y="13" width="20" height="20" />
+    </frame>
+  </frame>
+  <instance id="497:2939" name="Домашний индикатор поверх панели" x="0" y="852" width="402" height="22" />
+</frame>

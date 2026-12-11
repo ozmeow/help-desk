@@ -1,0 +1,72 @@
+<frame id="503:2538" name="Исполнитель · № 20 / Внутренний чат" x="87" y="12623" width="402" height="874">
+  <frame id="503:2539" name="Мои заявки под панелью комментариев" x="0" y="0" width="402" height="225">
+    <vector id="503:2540" name="Rectangle 39" x="15" y="0" width="372" height="312" />
+    <instance id="503:2541" name="Status bar - iPhone" x="0" y="0" width="402" height="65" />
+    <text id="503:2555" name="Мои заявки" x="116" y="62" width="170" height="35" />
+    <frame id="503:2556" name="Личная статистика · Назначено" x="93" y="109" width="84" height="62">
+      <vector id="503:2557" name="Vector" x="0" y="0" width="84" height="62" />
+      <text id="503:2558" name="0" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+      <text id="503:2559" name="Назначено" x="2" y="36" width="82" height="11" />
+    </frame>
+    <frame id="503:2560" name="Личная статистика · В работе" x="207" y="109" width="84" height="62">
+      <vector id="503:2561" name="Vector" x="0" y="0" width="84" height="62" />
+      <text id="503:2562" name="2" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+      <text id="503:2563" name="В работе" x="2" y="36" width="82" height="11" />
+    </frame>
+    <frame id="503:2564" name="Личная статистика · Выполнено" x="93" y="194" width="84" height="62">
+      <vector id="503:2565" name="Vector" x="0" y="0" width="84" height="62" />
+      <text id="503:2566" name="1" x="28" y="8" width="28" height="28" />
+      <text id="503:2567" name="Выполнено" x="2" y="36" width="82" height="11" />
+    </frame>
+    <frame id="503:2568" name="Личная статистика · Отклонено" x="207" y="194" width="84" height="62">
+      <vector id="503:2569" name="Vector" x="0" y="0" width="84" height="62" />
+      <text id="503:2570" name="1" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+      <text id="503:2571" name="Отклонено" x="2" y="36" width="82" height="11" />
+    </frame>
+  </frame>
+  <frame id="503:2572" name="Затемнение" x="0" y="0" width="402" height="874" />
+  <frame id="503:2573" name="Панель комментариев" x="0" y="225" width="402" height="649">
+    <frame id="503:2574" name="Ручка панели" x="177" y="14" width="40" height="6" />
+    <text id="503:2575" name="Комментарии" x="20" y="32" width="127" height="21" />
+    <text id="503:2576" name="Заявка № 20 · Протечка кулера в зоне кухни" x="20" y="56" width="312" height="15" />
+    <frame id="503:2577" name="Закрыть комментарии" x="337" y="32" width="36" height="36">
+      <rounded-rectangle id="503:2578" name="Поверхность" x="337" y="32" width="36" height="36" />
+      <frame id="503:2579" name="x" x="347" y="42" width="16" height="16" />
+    </frame>
+    <frame id="503:2582" name="Общий чат" x="20" y="91" width="173" height="43">
+      <text id="503:2583" name="Общий чат" x="53.5" y="14" width="66" height="15" />
+    </frame>
+    <frame id="503:2584" name="Внутренний чат" x="203" y="91" width="179" height="43">
+      <text id="503:2585" name="Внутренний чат" x="51.5" y="14" width="96" height="15" />
+      <frame id="503:2586" name="Замок" x="29.5" y="13" width="16" height="16" />
+    </frame>
+    <frame id="503:2590" name="Кто видит сообщения" x="20" y="144" width="362" height="48">
+      <frame id="503:2591" name="Замок" x="13" y="16" width="16" height="16" />
+      <text id="503:2595" name="Только диспетчер и исполнитель" x="43" y="8" width="202" height="16" />
+      <text id="503:2596" name="Сообщения не видны заявителю." x="43" y="26" width="305" height="14" />
+    </frame>
+    <text id="503:2597" name="6 июня 2026" x="166" y="211" width="70" height="14" />
+    <frame id="503:2598" name="Сообщение · Диспетчер" x="20" y="242" width="320" height="80">
+      <frame id="503:2599" name="Автор и время" x="15" y="12" width="290" height="15">
+        <text id="503:2600" name="Диспетчер" x="0" y="0" width="67" height="15" />
+        <text id="503:2601" name="06:22" x="262" y="1.5" width="28" height="12" />
+      </frame>
+      <text id="503:2602" name="Проверьте поддон и соединения. Если нужны детали, напишите сюда." x="15" y="34" width="290" height="34" />
+    </frame>
+    <frame id="503:2603" name="Сообщение · Вы" x="62" y="334" width="320" height="80">
+      <frame id="503:2604" name="Автор и время" x="15" y="12" width="290" height="15">
+        <text id="503:2605" name="Вы" x="0" y="0" width="18" height="15" />
+        <text id="503:2606" name="06:23" x="261" y="1.5" width="29" height="12" />
+      </frame>
+      <text id="503:2607" name="Проверю кулер и сообщу, что потребуется для ремонта." x="15" y="34" width="290" height="34" />
+    </frame>
+    <frame id="503:2608" name="Линия над полем ввода" x="0" y="556" width="402" height="1" />
+    <frame id="503:2609" name="Поле комментария" x="20" y="571" width="301" height="47">
+      <text id="503:2610" name="Написать во внутренний чат…" x="13" y="15" width="193" height="16" />
+    </frame>
+    <frame id="503:2611" name="Отправить комментарий" x="331" y="571" width="51" height="47">
+      <instance id="503:2612" name="Отправить" x="15" y="13" width="20" height="20" />
+    </frame>
+  </frame>
+  <instance id="503:2613" name="Домашний индикатор поверх панели" x="0" y="852" width="402" height="22" />
+</frame>

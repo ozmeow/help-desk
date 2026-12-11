@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="372" height="363" viewBox="0 0 372 363" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 9">
+<g id="Rectangle 37">
+<use xlink:href="#stroke0_0_168" fill="#BBF6E2"/>
+<mask id="stroke1_0_168" fill="white">
+<use xlink:href="#stroke0_0_168"/>
+</mask>
+<path d="M321.273 0H303.5V18.2715H282V37.8499H266V18.2718L30 18.2716C13.4315 18.2715 0 31.703 0 48.2716V319.534C0 336.103 13.4315 349.534 30 349.534H59V335H75.5V349.534H96V363H115.5V349.534H342C358.569 349.534 372 336.103 372 319.534V48.2715C372 31.703 358.569 18.2715 342 18.2715H321.273V0Z" stroke-width="2" stroke="black" mask="url(#stroke1_0_168)"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_168" d="M372 48.2715C372 31.703 358.569 18.2715 342 18.2715H321.273V0H303.5V18.2715H282V37.8499H266V18.2718L30 18.2716C13.4315 18.2715 0 31.703 0 48.2716V319.534C0 336.103 13.4315 349.534 30 349.534H59V335H75.5V349.534H96V363H115.5V349.534H342C358.569 349.534 372 336.103 372 319.534V48.2715Z"/>
+</defs>
+</svg>

@@ -1,0 +1,23 @@
+<frame id="520:3121" name="Исполнитель · Письмо отправлено" x="5960" y="12623" width="402" height="873">
+  <vector id="520:3122" name="Белая шапка" x="15" y="-33" width="372" height="201" />
+  <instance id="520:3123" name="Строка состояния iPhone" x="0" y="0" width="402" height="65" />
+  <text id="520:3137" name="Сброс пароля" x="63" y="77" width="276" height="31" />
+  <frame id="520:3138" name="Назад" x="20" y="66" width="42" height="44">
+    <instance id="520:3139" name="Стрелка назад" x="9" y="10" width="23" height="23" />
+  </frame>
+  <rounded-rectangle id="520:3756" name="Белая подложка таб-бара" x="0" y="787" width="402" height="86" />
+  <instance id="520:3141" name="Таб-бар · Профиль" x="0" y="787" width="393" height="86" />
+  <instance id="520:3162" name="Домашний индикатор" x="0" y="851" width="402" height="22" />
+  <frame id="520:3165" name="Восстановление доступа" x="15" y="147" width="372" height="234">
+    <instance id="520:3166" name="Конверт" x="20" y="22" width="27" height="27" />
+    <text id="520:3168" name="Проверьте почту" x="20" y="65" width="332" height="25" />
+    <text id="520:3169" name="Почта для сброса" x="20" y="106" width="332" height="44" />
+    <frame id="520:3170" name="К настройкам безопасности" x="20" y="166" width="332" height="46">
+      <text id="520:3171" name="К настройкам безопасности" x="72.5" y="15" width="187" height="16" />
+    </frame>
+  </frame>
+  <frame id="520:3231" name="Перейти · Домой" x="4" y="787" width="94" height="61" />
+  <frame id="520:3232" name="Перейти · Заявки" x="103" y="787" width="94" height="61" />
+  <frame id="520:3233" name="Перейти · Уведомления" x="203" y="787" width="94" height="61" />
+  <frame id="520:3234" name="Перейти · Профиль" x="304" y="787" width="94" height="61" />
+</frame>

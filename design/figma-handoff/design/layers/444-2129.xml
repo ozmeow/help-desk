@@ -1,0 +1,4 @@
+<frame id="444:2129" name="Меню заявки № 17 · оверлей" x="-4901" y="10362" width="402" height="874">
+  <instance id="444:2131" name="Frame 63" x="221" y="736" width="142" height="92" />
+  <rounded-rectangle id="444:2130" name="Нажатие вне меню → закрыть" x="0" y="0" width="402" height="874" />
+</frame>

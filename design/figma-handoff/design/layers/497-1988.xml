@@ -1,0 +1,18 @@
+<frame id="497:1988" name="01 · Диспетчер / Новая заявка" x="-5946" y="14158" width="402" height="874">
+  <frame id="497:2017" name="Белая карточка-пазл" x="15" y="294" width="372" height="210">
+    <vector id="497:2018" name="Rectangle 35" x="15" y="294" width="372" height="210" />
+  </frame>
+  <vector id="497:1997" name="Белая шапка-пазл" x="15" y="-21" width="372" height="201" />
+  <instance id="497:1998" name="Строка состояния iPhone" x="0" y="0" width="402" height="65" />
+  <text id="497:2012" name="Уведомления" x="125" y="81" width="152" height="35" />
+  <frame id="497:2013" name="Мятная карточка-пазл" x="15" y="152" width="372" height="212.5">
+    <vector id="497:2014" name="Rectangle 37" x="387" y="152" width="372" height="183.5" />
+    <rounded-rectangle id="497:2015" name="Поверхность" x="35" y="195.5" width="10" height="10" />
+    <rounded-rectangle id="497:2016" name="Поверхность" x="35" y="354.5" width="10" height="10" />
+  </frame>
+  <frame id="497:2019" name="Мятная карточка-пазл" x="15" y="467" width="372" height="185.5">
+    <vector id="497:2020" name="Rectangle 37" x="387" y="467" width="372" height="185.5" />
+  </frame>
+  <ellipse id="497:2021" name="Непрочитано" x="34" y="194" width="9" height="9" />
+  <text id="497:2022" name="Поступила заявка № 21" x="50" y="191" width="168" height="17" />
+  <text id="497:2023" name="Не работает кондиционер в переговорной 304.

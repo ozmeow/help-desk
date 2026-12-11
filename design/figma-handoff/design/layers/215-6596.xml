@@ -1,0 +1,72 @@
+<frame id="215:6596" name="Исполнитель · Мои заявки" x="-6332" y="12601" width="402" height="874">
+  <vector id="215:6597" name="Rectangle 39" x="15" y="0" width="372" height="312" />
+  <instance id="215:6598" name="Status bar - iPhone" x="0" y="0" width="402" height="65" />
+  <frame id="215:6599" name="Frame 36" x="15" y="388" width="372" height="168.99998474121094">
+    <vector id="215:6600" name="Rectangle 35" x="0" y="0" width="372" height="150.99998474121094" />
+    <text id="215:6601" name="Заявка № 20" x="20" y="40.5" width="121" height="19.97285270690918" />
+    <vector id="215:6602" name="Vector" x="24" y="116.98583984375" width="16" height="15.017182350158691" />
+    <text id="215:6603" name="06.06.2026" x="50" y="119.9892578125" width="52" height="13.315235137939453" />
+    <vector id="215:6604" name="Vector" x="325" y="111" width="17.5" height="15.851470947265625" />
+    <instance id="215:6607" name="Frame 42" x="117" y="111" width="69" height="25" />
+    <instance id="215:6608" name="Frame 43" x="196" y="111" width="69" height="25" />
+    <text id="215:6609" name="Протечка кулера в зоне кухни" x="19" y="79" width="309" height="15" />
+    <instance id="217:6835" name="Frame 50" x="205" y="41" width="142" height="76" />
+  </frame>
+  <frame id="215:6610" name="Frame 38" x="15" y="646" width="372" height="168.99998474121094" hidden="true">
+    <vector id="215:6611" name="Rectangle 35" x="0" y="0" width="372" height="168.99998474121094" />
+    <text id="215:6612" name="Заявка № 18" x="20" y="40.5" width="121" height="19.97285270690918" />
+    <vector id="215:6613" name="Vector" x="24" y="116.98583984375" width="16" height="15.017182350158691" />
+    <text id="215:6614" name="06.06.2026" x="50" y="119.9892578125" width="52" height="13.315235137939453" />
+    <vector id="215:6615" name="Vector" x="325" y="111" width="17.5" height="15.851470947265625" />
+    <instance id="215:6618" name="Frame 42" x="117" y="110" width="69" height="25" />
+    <instance id="215:6619" name="Frame 44" x="193" y="110" width="68" height="27" />
+    <text id="215:6620" name="Замена перегоревших ламп в коридоре" x="19" y="76" width="309" height="15" />
+    <instance id="217:6847" name="Frame 50" x="205" y="41" width="142" height="77" />
+  </frame>
+  <text id="215:6636" name="Мои заявки" x="116" y="62" width="170" height="35" />
+  <frame id="215:6642" name="Frame 33" x="15" y="520" width="372" height="165" hidden="true">
+    <vector id="215:6643" name="Rectangle 37" x="372" y="0" width="372" height="165" />
+    <text id="215:6644" name="Заявка № 19" x="18" y="32.244140625" width="121" height="19.97285270690918" />
+    <frame id="215:6645" name="fluent-mdl2:event-date" x="25" y="113" width="16" height="16" />
+    <text id="215:6647" name="06.06.2026" x="52" y="116" width="52" height="13.315235137939453" />
+    <frame id="215:6648" name="mdi-light:forum" x="325" y="111" width="20" height="20" />
+    <instance id="215:6654" name="Frame 41" x="117" y="111" width="69" height="25" />
+    <instance id="215:6655" name="Frame 43" x="193" y="111" width="69" height="27" />
+    <text id="215:6656" name="Настройка доступа по пропуску в серверную" x="19" y="74" width="309" height="15" />
+    <instance id="217:6843" name="Frame 50" x="206" y="33" width="142" height="88" />
+  </frame>
+  <frame id="215:6657" name="Frame 37" x="15" y="262" width="372" height="165">
+    <vector id="215:6658" name="Rectangle 37" x="372" y="0" width="372" height="165" />
+    <text id="215:6659" name="Заявка № 21" x="18" y="32.244140625" width="121" height="19.97285270690918" />
+    <frame id="215:6660" name="fluent-mdl2:event-date" x="24" y="111" width="16" height="16" />
+    <text id="215:6662" name="06.06.2026" x="50" y="113" width="52" height="13.315235137939453" />
+    <frame id="215:6663" name="mdi-light:forum" x="325" y="111" width="20" height="20" />
+    <instance id="215:6667" name="Frame 42" x="114" y="105" width="69" height="25" />
+    <instance id="215:6668" name="Frame 43" x="190" y="105" width="69" height="25" />
+    <text id="215:6669" name="Не работает кондиционер в переговорной 304" x="19" y="71" width="309" height="15" />
+    <instance id="215:6670" name="Frame 50" x="205" y="35" width="142" height="76" />
+  </frame>
+  <instance id="215:6671" name="Group 7" x="0" y="789" width="402" height="86" />
+  <instance id="215:6672" name="Индикатор iOS" x="0" y="852" width="402" height="22" />
+  <frame id="182:4691" name="Личная статистика · Назначено" x="93" y="109" width="84" height="62">
+    <vector id="182:4688" name="Vector" x="0" y="0" width="84" height="62" />
+    <text id="182:4689" name="0" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+    <text id="182:4690" name="Назначено" x="2" y="36" width="82" height="11" />
+  </frame>
+  <frame id="217:6853" name="Личная статистика · В работе" x="207" y="109" width="84" height="62">
+    <vector id="217:6854" name="Vector" x="0" y="0" width="84" height="62" />
+    <text id="217:6855" name="2" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+    <text id="217:6856" name="В работе" x="2" y="36" width="82" height="11" />
+  </frame>
+  <frame id="217:6857" name="Личная статистика · Выполнено" x="93" y="194" width="84" height="62">
+    <vector id="217:6858" name="Vector" x="0" y="0" width="84" height="62" />
+    <text id="217:6859" name="1" x="28" y="8" width="28" height="28" />
+    <text id="217:6860" name="Выполнено" x="2" y="36" width="82" height="11" />
+  </frame>
+  <frame id="217:6861" name="Личная статистика · Отклонено" x="207" y="194" width="84" height="62">
+    <vector id="217:6862" name="Vector" x="0" y="0" width="84" height="62" />
+    <text id="217:6863" name="1" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+    <text id="217:6864" name="Отклонено" x="2" y="36" width="82" height="11" />
+  </frame>
+  <frame id="514:2427" name="Заявки · открытие истории" x="102" y="788" width="96" height="61" />
+</frame>

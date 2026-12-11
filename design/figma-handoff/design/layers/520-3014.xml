@@ -1,0 +1,30 @@
+<frame id="520:3014" name="Исполнитель · Пароль показан" x="5076" y="12623" width="402" height="873">
+  <vector id="520:3015" name="Белая шапка" x="15" y="-33" width="372" height="201" />
+  <instance id="520:3016" name="Строка состояния iPhone" x="0" y="0" width="402" height="65" />
+  <text id="520:3030" name="Пароль и безопасность" x="63" y="77" width="276" height="31" />
+  <frame id="520:3031" name="Назад" x="20" y="66" width="42" height="44">
+    <instance id="520:3032" name="Стрелка назад" x="9" y="10" width="23" height="23" />
+  </frame>
+  <rounded-rectangle id="520:3754" name="Белая подложка таб-бара" x="0" y="787" width="402" height="86" />
+  <instance id="520:3034" name="Таб-бар · Профиль" x="0" y="787" width="393" height="86" />
+  <instance id="520:3055" name="Домашний индикатор" x="0" y="851" width="402" height="22" />
+  <frame id="520:3058" name="Пароль аккаунта" x="15" y="147" width="372" height="208">
+    <frame id="520:3059" name="Текущий пароль" x="20" y="22" width="332" height="70">
+      <text id="520:3060" name="Текущий пароль" x="0" y="0" width="93" height="14" />
+      <frame id="520:3061" name="Поле · Текущий пароль" x="0" y="20" width="332" height="50">
+        <text id="520:3062" name="Demo-Profile-21!" x="14" y="15.5" width="260" height="19" />
+        <frame id="520:3063" name="Скрыть пароль" x="279" y="4" width="42" height="42">
+          <instance id="520:3064" name="Перечёркнутый глаз" x="10.5" y="10.5" width="21" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <text id="520:3066" name="В прототипе используется демонстрационный пароль." x="20" y="108" width="332" height="16" />
+    <frame id="520:3067" name="Сбросить пароль" x="20" y="140" width="332" height="46">
+      <text id="520:3068" name="Сбросить пароль" x="108.5" y="15" width="115" height="16" />
+    </frame>
+  </frame>
+  <frame id="520:3213" name="Перейти · Домой" x="4" y="787" width="94" height="61" />
+  <frame id="520:3214" name="Перейти · Заявки" x="103" y="787" width="94" height="61" />
+  <frame id="520:3215" name="Перейти · Уведомления" x="203" y="787" width="94" height="61" />
+  <frame id="520:3216" name="Перейти · Профиль" x="304" y="787" width="94" height="61" />
+</frame>

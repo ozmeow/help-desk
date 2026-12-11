@@ -1,0 +1,12 @@
+<frame id="501:3741" name="Frame 72" x="-5740" y="9903" width="237" height="233">
+  <rounded-rectangle id="501:3671" name="Rectangle 51" x="0" y="0" width="237" height="233" />
+  <text id="501:2765" name="Прикрепить фото проблемы" x="32" y="197" width="173" height="15" />
+  <rounded-rectangle id="501:3739" name="Поверхность" x="68" y="64" width="100" height="106" />
+  <frame id="501:3673" name="Group 31" x="91" y="104.6865234375" width="54.6400146484375" height="24.626262664794922">
+    <vector id="501:2766" name="Vector" x="91" y="104.6865234375" width="54.6400146484375" height="24.626262664794922" />
+    <text id="501:2767" name="+ Фото" x="100" y="109.23737382888794" width="36" height="12.848484992980957" />
+  </frame>
+  <frame id="501:3743" name="Group 30" x="197" y="18" width="16" height="16">
+    <frame id="501:3745" name="x" x="197" y="18" width="16" height="16" />
+  </frame>
+</frame>

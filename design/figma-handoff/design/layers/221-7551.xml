@@ -1,0 +1,123 @@
+<frame id="221:7551" name="Frame 56" x="-5408" y="12601" width="402" height="874">
+  <vector id="221:7552" name="Rectangle 39" x="15" y="0" width="372" height="312" />
+  <instance id="221:7553" name="Status bar - iPhone" x="0" y="0" width="402" height="65" />
+  <frame id="221:7554" name="Frame 36" x="21" y="391" width="372" height="168.99998474121094">
+    <vector id="221:7555" name="Rectangle 35" x="0" y="0" width="372" height="168.99998474121094" />
+    <text id="221:7556" name="Заявка № 20" x="20" y="40.5" width="121" height="19.97285270690918" />
+    <vector id="221:7557" name="Vector" x="24" y="116.98583984375" width="16" height="15.017182350158691" />
+    <text id="221:7558" name="06.06.2026" x="50" y="119.9892578125" width="52" height="13.315235137939453" />
+    <vector id="221:7559" name="Vector" x="299.8333740234375" y="112.48046875" width="17.5" height="15.851470947265625" />
+    <vector id="221:7560" name="Vector" x="331" y="109.9775390625" width="20" height="20.02290916442871" />
+    <instance id="221:7561" name="Frame 42" x="117" y="111" width="69" height="25" />
+    <instance id="221:7562" name="Frame 43" x="196" y="111" width="69" height="25" />
+    <text id="221:7563" name="Протечка кулера в зоне кухни" x="19" y="79" width="309" height="15" />
+    <instance id="221:7564" name="Frame 50" x="205" y="41" width="142" height="92" />
+  </frame>
+  <frame id="221:7565" name="Frame 38" x="21" y="649" width="372" height="168.99998474121094" hidden="true">
+    <vector id="221:7566" name="Rectangle 35" x="0" y="0" width="372" height="168.99998474121094" />
+    <text id="221:7567" name="Заявка № 18" x="20" y="40.5" width="121" height="19.97285270690918" />
+    <vector id="221:7568" name="Vector" x="24" y="116.98583984375" width="16" height="15.017182350158691" />
+    <text id="221:7569" name="06.06.2026" x="50" y="119.9892578125" width="52" height="13.315235137939453" />
+    <vector id="221:7570" name="Vector" x="299.8333740234375" y="112.48046875" width="17.5" height="15.851470947265625" />
+    <vector id="221:7571" name="Vector" x="331" y="109.9775390625" width="20" height="20.02290916442871" />
+    <instance id="221:7572" name="Frame 42" x="117" y="110" width="69" height="25" />
+    <instance id="221:7573" name="Frame 44" x="193" y="110" width="68" height="27" />
+    <text id="221:7574" name="Замена перегоревших ламп в коридоре" x="19" y="76" width="309" height="15" />
+    <instance id="221:7575" name="Frame 50" x="205" y="41" width="142" height="92" />
+  </frame>
+  <text id="221:7576" name="Мои заявки" x="116" y="65" width="170" height="35" />
+  <frame id="221:7577" name="Frame 33" x="21" y="523" width="372" height="165" hidden="true">
+    <vector id="221:7578" name="Rectangle 37" x="372" y="0" width="372" height="165" />
+    <text id="221:7579" name="Заявка № 19" x="18" y="32.244140625" width="121" height="19.97285270690918" />
+    <frame id="221:7580" name="fluent-mdl2:event-date" x="25" y="113" width="16" height="16" />
+    <text id="221:7582" name="06.06.2026" x="52" y="116" width="52" height="13.315235137939453" />
+    <frame id="221:7583" name="mdi-light:forum" x="291" y="111" width="20" height="20" />
+    <frame id="221:7585" name="codicon:account" x="322" y="111" width="20" height="20" />
+    <instance id="221:7587" name="Frame 41" x="117" y="111" width="69" height="25" />
+    <instance id="221:7588" name="Frame 43" x="193" y="111" width="69" height="27" />
+    <text id="221:7589" name="Настройка доступа по пропуску в серверную" x="19" y="74" width="309" height="15" />
+    <instance id="221:7590" name="Frame 50" x="206" y="33" width="142" height="92" />
+  </frame>
+  <frame id="221:7591" name="Frame 37" x="21" y="265" width="372" height="165">
+    <vector id="221:7592" name="Rectangle 37" x="372" y="0" width="372" height="165" />
+    <text id="221:7593" name="Заявка № 21" x="18" y="32.244140625" width="121" height="19.97285270690918" />
+    <frame id="221:7594" name="fluent-mdl2:event-date" x="24" y="111" width="16" height="16" />
+    <text id="221:7596" name="06.06.2026" x="50" y="113" width="52" height="13.315235137939453" />
+    <frame id="221:7597" name="mdi-light:forum" x="291" y="111" width="20" height="20" />
+    <frame id="221:7599" name="codicon:account" x="322" y="111" width="20" height="20" />
+    <instance id="221:7601" name="Frame 42" x="114" y="105" width="69" height="25" />
+    <instance id="221:7602" name="Frame 43" x="190" y="105" width="69" height="25" />
+    <text id="221:7603" name="Не работает кондиционер в переговорной 304" x="19" y="71" width="309" height="15" />
+    <instance id="221:7604" name="Frame 50" x="205" y="35" width="142" height="92" />
+  </frame>
+  <instance id="221:7605" name="Group 7" x="0" y="789" width="402" height="86" />
+  <instance id="221:7606" name="Индикатор iOS" x="0" y="852" width="402" height="22" />
+  <frame id="221:7607" name="Личная статистика · Назначено" x="99" y="112" width="84" height="62">
+    <vector id="221:7608" name="Vector" x="0" y="0" width="84" height="62" />
+    <text id="221:7609" name="0" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+    <text id="221:7610" name="Назначено" x="2" y="36" width="82" height="11" />
+  </frame>
+  <frame id="221:7611" name="Личная статистика · В работе" x="213" y="112" width="84" height="62">
+    <vector id="221:7612" name="Vector" x="0" y="0" width="84" height="62" />
+    <text id="221:7613" name="2" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+    <text id="221:7614" name="В работе" x="2" y="36" width="82" height="11" />
+  </frame>
+  <frame id="221:7615" name="Личная статистика · Выполнено" x="99" y="197" width="84" height="62">
+    <vector id="221:7616" name="Vector" x="0" y="0" width="84" height="62" />
+    <text id="221:7617" name="1" x="28" y="8" width="28" height="28" />
+    <text id="221:7618" name="Выполнено" x="2" y="36" width="82" height="11" />
+  </frame>
+  <frame id="221:7619" name="Личная статистика · Отклонено" x="213" y="197" width="84" height="62">
+    <vector id="221:7620" name="Vector" x="0" y="0" width="84" height="62" />
+    <text id="221:7621" name="1" x="35.73684310913086" y="8.1578950881958" width="12.526315689086914" height="27.736841201782227" />
+    <text id="221:7622" name="Отклонено" x="2" y="36" width="82" height="11" />
+  </frame>
+  <rounded-rectangle id="221:7623" name="Поверхность" x="0" y="-3" width="400" height="794" />
+  <frame id="221:7624" name="Область прокрутки" x="0" y="225" width="402" height="663">
+    <rounded-rectangle id="221:7625" name="Поверхность" x="0" y="-2" width="402" height="650" />
+    <rounded-rectangle id="221:7626" name="Переход → Заявитель · Заявки" x="0" y="2" width="393" height="26" />
+    <rounded-rectangle id="221:7627" name="Поверхность" x="176.5" y="14" width="40" height="6" />
+    <frame id="221:7628" name="Содержимое карточки" x="0" y="28" width="402" height="411">
+      <text id="221:7629" name="Заявка № 21" x="20" y="3" width="113" height="21" />
+      <text id="221:7630" name="АХО / Ремонт • 06.06.2026" x="20" y="28" width="161" height="15" />
+      <frame id="221:7631" name="Group 30" x="337" y="0" width="36" height="36">
+        <rounded-rectangle id="221:7632" name="Поверхность" x="337" y="0" width="36" height="36" />
+        <frame id="221:7633" name="x" x="347" y="10" width="16" height="16" />
+      </frame>
+      <instance id="221:7636" name="Frame 42" x="20" y="52" width="69" height="25" />
+      <instance id="221:7637" name="Frame 48" x="100" y="52" width="69" height="25" />
+      <text id="221:7638" name="Корпус Б, каб. 304" x="260" y="57" width="112" height="15" />
+      <text id="221:7639" name="06.06.2026" x="298.080078125" y="236.5" width="64" height="14" />
+      <rounded-rectangle id="221:7640" name="Переход → Заявитель · Заявки" x="337" y="0" width="36" height="36" />
+      <frame id="221:7641" name="Frame 47" x="17" y="86" width="358" height="206.80532836914062">
+        <vector id="221:7642" name="Vector" x="6" y="0" width="358" height="182" />
+        <text id="221:7643" name="Не работает кондиционер в переговорной 304" x="34" y="12" width="317" height="56" />
+        <text id="221:7644" name="Автор: Артём Соколов" x="34" y="149" width="138" height="32" />
+        <text id="221:7645" name="06.06.2026" x="273" y="149" width="91" height="32" />
+        <vector id="221:7646" name="Vector" x="268.1572265625" y="181.068359375" width="48.47697067260742" height="25.73648452758789" />
+        <vector id="221:7647" name="Vector" x="268.1572265625" y="183.212890625" width="48.47697067260742" height="23.59177589416504" />
+        <text id="221:7648" name="После утреннего запуска кондиционер мигает красным индикатором и не охлаждает помещение. В 14:00 запланирована встреча с клиентами." x="34" y="70" width="317" height="42" />
+        <line id="221:7649" name="Line 19" x="34" y="132" width="311" height="0" />
+      </frame>
+      <vector id="221:7650" name="Vector" x="23" y="312" width="358" height="94" />
+      <vector id="221:7651" name="Vector" x="113.47705078125" y="313.736328125" width="48.47697292256271" height="25.736488765578542" />
+      <vector id="221:7652" name="Vector" x="113.47705078125" y="311.591796875" width="48.47697273506583" height="23.59178013215569" />
+      <text id="221:7653" name="Мастер по вентиляции уже направлен на 3 этаж, ожидаемое время ремонта — 40 минут." x="52" y="360" width="317" height="42" />
+      <text id="221:7654" name="Ответ диспетчера" x="61" y="325" width="317" height="24" />
+      <vector id="221:7655" name="Vector" x="39.66650390625" y="329.3330078125" width="10.666666984558105" height="13.335567474365234" />
+      <vector id="221:7656" name="Vector" x="43" y="334.6669921875" width="4" height="2.6666667461395264" />
+      <frame id="503:2950" name="Открыть комментарии" x="201" y="0" width="127" height="36">
+        <frame id="503:2951" name="mdi-light:forum" x="10" y="8" width="20" height="20" />
+        <text id="503:2953" name="Комментарии" x="36" y="11" width="77" height="14" />
+      </frame>
+    </frame>
+    <frame id="221:7657" name="Frame 49" x="14" y="429" width="358" height="206.80532836914062">
+      <vector id="221:7658" name="Vector" x="6" y="25" width="358" height="157" />
+      <text id="221:7659" name="Назначено вам" x="34" y="37" width="317" height="56" />
+      <vector id="221:7660" name="Vector" x="268.1572265625" y="181.068359375" width="48.47697067260742" height="25.73648452758789" />
+      <vector id="221:7661" name="Vector" x="268.1572265625" y="183.212890625" width="48.47697067260742" height="23.59177589416504" />
+      <text id="221:7662" name="Внутренний комментарии диспетчера: проверьте заявку на месте" x="34" y="72" width="317" height="42" />
+      <symbol id="221:7789" name="Component 12" x="25.5" y="124.8271484375" width="319" height="42" />
+    </frame>
+  </frame>
+</frame>

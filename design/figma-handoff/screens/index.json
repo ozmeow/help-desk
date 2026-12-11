@@ -1,0 +1,1919 @@
+[
+  {
+    "type": "frame",
+    "id": "159:2021",
+    "name": "01-login-2 1",
+    "x": -6759,
+    "y": 11451,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=159-2021",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/159-2021.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "182:4221",
+    "name": "Frame 30",
+    "x": -5870,
+    "y": 11451,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-4221",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/182-4221.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "166:3698",
+    "name": "01-login-2 2",
+    "x": -6332,
+    "y": 11451,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=166-3698",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/166-3698.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "182:5295",
+    "name": "Frame 47",
+    "x": -1608,
+    "y": 11452,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-5295",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/182-5295.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "262:1922",
+    "name": "Меню заявки № 20 · оверлей",
+    "x": -6352,
+    "y": 10362,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=262-1922",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/262-1922.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "212:5886",
+    "name": "Property 1=Variant2",
+    "x": 20,
+    "y": 132,
+    "width": 142,
+    "height": 92,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=212-5886",
+    "roles": [
+      "Заявитель",
+      "Исполнитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-212-5886.png",
+      "width": 142,
+      "height": 92
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "182:5647",
+    "name": "Frame 49",
+    "x": -724,
+    "y": 11452,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-5647",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/182-5647.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "262:1970",
+    "name": "Меню заявки № 18 · оверлей",
+    "x": -5368,
+    "y": 10362,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=262-1970",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/262-1970.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "444:2129",
+    "name": "Меню заявки № 17 · оверлей",
+    "x": -4901,
+    "y": 10362,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=444-2129",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/444-2129.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "119:1204",
+    "name": "Frame 26",
+    "x": -5408,
+    "y": 11451,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=119-1204",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/119-1204.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "182:5471",
+    "name": "Frame 48",
+    "x": -1166,
+    "y": 11452,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-5471",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/182-5471.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "262:1946",
+    "name": "Меню заявки № 19 · оверлей",
+    "x": -5870,
+    "y": 10362,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=262-1946",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/262-1946.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "182:5069",
+    "name": "Frame 46",
+    "x": -2050,
+    "y": 11452,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-5069",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/182-5069.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "262:1898",
+    "name": "Меню заявки № 21 · оверлей",
+    "x": -6879,
+    "y": 10362,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=262-1898",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/262-1898.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "114:792",
+    "name": "Property 1=applications",
+    "x": 20,
+    "y": 126,
+    "width": 393,
+    "height": 86,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=114-792",
+    "roles": [
+      "Заявитель",
+      "Исполнитель",
+      "Диспетчер"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-114-792.png",
+      "width": 393,
+      "height": 86
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "114:855",
+    "name": "Property 1=notification",
+    "x": 20,
+    "y": 232,
+    "width": 393,
+    "height": 86,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=114-855",
+    "roles": [
+      "Заявитель",
+      "Исполнитель",
+      "Диспетчер"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-114-855.png",
+      "width": 393,
+      "height": 86
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "114:1077",
+    "name": "Frame 25",
+    "x": -3056,
+    "y": 11452,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=114-1077",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/114-1077.png",
+      "width": 402,
+      "height": 873
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "114:876",
+    "name": "Property 1=profile",
+    "x": 20,
+    "y": 338,
+    "width": 393,
+    "height": 86,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=114-876",
+    "roles": [
+      "Заявитель",
+      "Исполнитель",
+      "Диспетчер"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-114-876.png",
+      "width": 393,
+      "height": 86
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "103:615",
+    "name": "Frame 24",
+    "x": -2611,
+    "y": 11452,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=103-615",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/103-615.png",
+      "width": 402,
+      "height": 873
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "212:5884",
+    "name": "Property 1=Default",
+    "x": 20,
+    "y": 20,
+    "width": 142,
+    "height": 92,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=212-5884",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-212-5884.png",
+      "width": 142,
+      "height": 92
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "251:9256",
+    "name": "04-success-2 2",
+    "x": -4499,
+    "y": 11451,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=251-9256",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/251-9256.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "114:768",
+    "name": "Property 1=home",
+    "x": 20,
+    "y": 20,
+    "width": 393,
+    "height": 86,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=114-768",
+    "roles": [
+      "Заявитель",
+      "Исполнитель",
+      "Диспетчер"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-114-768.png",
+      "width": 393,
+      "height": 86
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "182:4024",
+    "name": "Property 1=Default",
+    "x": 20,
+    "y": 20,
+    "width": 98,
+    "height": 88,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-4024",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-182-4024.png",
+      "width": 98,
+      "height": 88
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "182:4080",
+    "name": "Property 1=Variant2",
+    "x": 20,
+    "y": 128,
+    "width": 98,
+    "height": 88,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-4080",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-182-4080.png",
+      "width": 100,
+      "height": 90
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "182:4064",
+    "name": "Property 1=Variant2",
+    "x": 20,
+    "y": 128,
+    "width": 98,
+    "height": 88,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-4064",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-182-4064.png",
+      "width": 100,
+      "height": 90
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "182:4028",
+    "name": "Property 1=Variant2",
+    "x": 20,
+    "y": 128,
+    "width": 98,
+    "height": 88,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-4028",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-182-4028.png",
+      "width": 100,
+      "height": 90
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "182:4040",
+    "name": "Property 1=Variant2",
+    "x": 20,
+    "y": 128,
+    "width": 98,
+    "height": 88,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-4040",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-182-4040.png",
+      "width": 100,
+      "height": 90
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "182:4052",
+    "name": "Property 1=Variant2",
+    "x": 20,
+    "y": 128,
+    "width": 98,
+    "height": 88,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=182-4052",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-182-4052.png",
+      "width": 100,
+      "height": 90
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "501:4384",
+    "name": "Property 1=Variant2",
+    "x": 20,
+    "y": 73.82074737548828,
+    "width": 74,
+    "height": 33.82074737548828,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=501-4384",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-501-4384.png",
+      "width": 76,
+      "height": 36
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "501:4389",
+    "name": "Property 1=Variant2",
+    "x": 20,
+    "y": 73.82074737548828,
+    "width": 74,
+    "height": 33.82074737548828,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=501-4389",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-501-4389.png",
+      "width": 76,
+      "height": 36
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "501:4399",
+    "name": "Property 1=Variant2",
+    "x": 20,
+    "y": 73.82074737548828,
+    "width": 74,
+    "height": 33.82074737548828,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=501-4399",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-501-4399.png",
+      "width": 76,
+      "height": 36
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "symbol",
+    "id": "501:4394",
+    "name": "Property 1=Variant2",
+    "x": 20,
+    "y": 73.82074737548828,
+    "width": 74,
+    "height": 33.82074737548828,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=501-4394",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "компонент",
+    "png": {
+      "file": "assets/component-501-4394.png",
+      "width": 76,
+      "height": 36
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "159:1643",
+    "name": "04-success-2 1",
+    "x": -4966,
+    "y": 11450,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=159-1643",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/159-1643.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "501:3741",
+    "name": "Frame 72",
+    "x": -5740,
+    "y": 9903,
+    "width": 237,
+    "height": 233,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=501-3741",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "отдельно выбран",
+    "png": {
+      "file": "screens/501-3741.png",
+      "width": 237,
+      "height": 233
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "251:9595",
+    "name": "05-empty-state 2",
+    "x": -3615,
+    "y": 11450,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=251-9595",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/251-9595.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "251:9460",
+    "name": "04-success-2 3",
+    "x": -4057,
+    "y": 11451,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=251-9460",
+    "roles": [
+      "Заявитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/251-9460.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "212:5923",
+    "name": "Исполнитель",
+    "x": -6774,
+    "y": 12601,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=212-5923",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/212-5923.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "215:6596",
+    "name": "Исполнитель · Мои заявки",
+    "x": -6332,
+    "y": 12601,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=215-6596",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/215-6596.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "221:7792",
+    "name": "Frame 57",
+    "x": -4901,
+    "y": 12600,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=221-7792",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/221-7792.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "503:2461",
+    "name": "Исполнитель · № 20 / Общий чат",
+    "x": -355,
+    "y": 12623,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=503-2461",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/503-2461.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "221:8752",
+    "name": "Frame 61",
+    "x": -3133,
+    "y": 12600,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=221-8752",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/221-8752.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "503:2773",
+    "name": "Исполнитель · № 18 / Общий чат",
+    "x": 1413,
+    "y": 12623,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=503-2773",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/503-2773.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "221:8368",
+    "name": "Frame 59",
+    "x": -4017,
+    "y": 12600,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=221-8368",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/221-8368.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "503:2617",
+    "name": "Исполнитель · № 19 / Общий чат",
+    "x": 529,
+    "y": 12623,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=503-2617",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/503-2617.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "221:7551",
+    "name": "Frame 56",
+    "x": -5408,
+    "y": 12601,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=221-7551",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/221-7551.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "503:2305",
+    "name": "Исполнитель · № 21 / Общий чат",
+    "x": -1239,
+    "y": 12623,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=503-2305",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/503-2305.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "212:6531",
+    "name": "Frame 53",
+    "x": -2209,
+    "y": 12600,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=212-6531",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/212-6531.png",
+      "width": 402,
+      "height": 873
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "212:6453",
+    "name": "Frame 52",
+    "x": 4502,
+    "y": 11560,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=212-6453",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/212-6453.png",
+      "width": 402,
+      "height": 873
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "514:2337",
+    "name": "Исполнитель · Заявки",
+    "x": -1744,
+    "y": 12623,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=514-2337",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/514-2337.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "221:8176",
+    "name": "Frame 58",
+    "x": -4459,
+    "y": 12601,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=221-8176",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/221-8176.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "503:2538",
+    "name": "Исполнитель · № 20 / Внутренний чат",
+    "x": 87,
+    "y": 12623,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=503-2538",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/503-2538.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "221:8944",
+    "name": "Frame 62",
+    "x": -2691,
+    "y": 12601,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=221-8944",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/221-8944.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "503:2850",
+    "name": "Исполнитель · № 18 / Внутренний чат",
+    "x": 1855,
+    "y": 12623,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=503-2850",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/503-2850.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "221:8560",
+    "name": "Frame 60",
+    "x": -3575,
+    "y": 12601,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=221-8560",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/221-8560.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "503:2694",
+    "name": "Исполнитель · № 19 / Внутренний чат",
+    "x": 971,
+    "y": 12623,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=503-2694",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/503-2694.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "503:2382",
+    "name": "Исполнитель · № 21 / Внутренний чат",
+    "x": -797,
+    "y": 12623,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=503-2382",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/503-2382.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "217:7346",
+    "name": "Frame 55",
+    "x": -5870,
+    "y": 12600,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=217-7346",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/217-7346.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:2763",
+    "name": "Исполнитель · Личные данные",
+    "x": 3308,
+    "y": 12623,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-2763",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/520-2763.png",
+      "width": 402,
+      "height": 873
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "520:2959",
+    "name": "Исполнитель · Пароль и безопасность",
+    "x": 4634,
+    "y": 12623,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-2959",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-2959.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:2828",
+    "name": "Исполнитель · Редактирование ФИО",
+    "x": 3750,
+    "y": 12623,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-2828",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-2828.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:3014",
+    "name": "Исполнитель · Пароль показан",
+    "x": 5076,
+    "y": 12623,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-3014",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-3014.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:3069",
+    "name": "Исполнитель · Сброс пароля",
+    "x": 5518,
+    "y": 12623,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-3069",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-3069.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:2893",
+    "name": "Исполнитель · Личные данные · сохранено",
+    "x": 4192,
+    "y": 12623,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-2893",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-2893.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:3121",
+    "name": "Исполнитель · Письмо отправлено",
+    "x": 5960,
+    "y": 12623,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-3121",
+    "roles": [
+      "Исполнитель"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-3121.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "497:1988",
+    "name": "01 · Диспетчер / Новая заявка",
+    "x": -5946,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=497-1988",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/497-1988.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "497:1990",
+    "name": "03 · Диспетчер / Открытая заявка",
+    "x": -5062,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=497-1990",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/497-1990.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "497:1989",
+    "name": "02 · Диспетчер / Входящие",
+    "x": -5504,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=497-1989",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/497-1989.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "516:2612",
+    "name": "Диспетчер · № 20 / Внутренний чат",
+    "x": -1084,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=516-2612",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/516-2612.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "520:2652",
+    "name": "Диспетчер · Профиль",
+    "x": 4272,
+    "y": 15339,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-2652",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/520-2652.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "497:1991",
+    "name": "04 · Диспетчер / Категория",
+    "x": -4620,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=497-1991",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/497-1991.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "516:2468",
+    "name": "Диспетчер · № 20 / Общий чат",
+    "x": -1526,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=516-2468",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/516-2468.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "516:2332",
+    "name": "Диспетчер · Заявка № 20",
+    "x": -1968,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=516-2332",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/516-2332.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "516:3326",
+    "name": "Диспетчер · № 18 / Общий чат",
+    "x": 1126,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=516-3326",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/516-3326.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "516:3190",
+    "name": "Диспетчер · Заявка № 18",
+    "x": 684,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=516-3190",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/516-3190.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "516:2897",
+    "name": "Диспетчер · № 19 / Общий чат",
+    "x": -200,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=516-2897",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/516-2897.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "516:2761",
+    "name": "Диспетчер · Заявка № 19",
+    "x": -642,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=516-2761",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/516-2761.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:3249",
+    "name": "Диспетчер · Личные данные",
+    "x": 2906,
+    "y": 14158,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-3249",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-3249.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:3445",
+    "name": "Диспетчер · Пароль и безопасность",
+    "x": 4232,
+    "y": 14158,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-3445",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-3445.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "497:1992",
+    "name": "05 · Диспетчер / Выбор исполнителя",
+    "x": -4178,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=497-1992",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/497-1992.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "516:3470",
+    "name": "Диспетчер · № 18 / Внутренний чат",
+    "x": 1568,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=516-3470",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/516-3470.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "516:3041",
+    "name": "Диспетчер · № 19 / Внутренний чат",
+    "x": 242,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=516-3041",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/516-3041.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:3314",
+    "name": "Диспетчер · Редактирование ФИО",
+    "x": 3348,
+    "y": 14158,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-3314",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-3314.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:3500",
+    "name": "Диспетчер · Пароль показан",
+    "x": 4674,
+    "y": 14158,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-3500",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-3500.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:3555",
+    "name": "Диспетчер · Сброс пароля",
+    "x": 5116,
+    "y": 14158,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-3555",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-3555.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "497:1993",
+    "name": "06 · Диспетчер / Заявка назначена",
+    "x": -3736,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=497-1993",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/497-1993.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "520:3379",
+    "name": "Диспетчер · Личные данные · сохранено",
+    "x": 3790,
+    "y": 14158,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-3379",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-3379.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "520:3607",
+    "name": "Диспетчер · Письмо отправлено",
+    "x": 5558,
+    "y": 14158,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=520-3607",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/520-3607.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "497:1994",
+    "name": "07 · Диспетчер / Список после назначения",
+    "x": -3294,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=497-1994",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "screens/497-1994.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "497:1995",
+    "name": "08 · Диспетчер / Общий чат",
+    "x": -2852,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=497-1995",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/497-1995.png",
+      "width": 402,
+      "height": 874
+    }
+  },
+  {
+    "type": "frame",
+    "id": "497:1996",
+    "name": "09 · Диспетчер / Внутренний чат",
+    "x": -2410,
+    "y": 14158,
+    "width": 402,
+    "height": 874,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=497-1996",
+    "roles": [
+      "Диспетчер"
+    ],
+    "status": "в сценарии",
+    "png": {
+      "file": "screens/497-1996.png",
+      "width": 402,
+      "height": 874
+    },
+    "assetSourceTruncated": false
+  },
+  {
+    "type": "frame",
+    "id": "511:3452",
+    "name": "Frame 73",
+    "x": -207,
+    "y": 11494,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=511-3452",
+    "roles": [],
+    "status": "отдельно выбран",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/511-3452.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "frame",
+    "id": "123:1525",
+    "name": "Frame 28",
+    "x": -1407,
+    "y": 10012,
+    "width": 402,
+    "height": 873,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=123-1525",
+    "roles": [],
+    "status": "отдельно выбран",
+    "assetSourceTruncated": true,
+    "png": {
+      "file": "screens/123-1525.png",
+      "width": 402,
+      "height": 873
+    }
+  },
+  {
+    "type": "COMPONENT_SET",
+    "id": "501:4383",
+    "name": "Frame 68",
+    "x": -7761,
+    "y": 11789,
+    "width": 114,
+    "height": 127.64105987548828,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=501-4383",
+    "roles": [],
+    "status": "компонент",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "assets/component-501-4383.png",
+      "width": 114,
+      "height": 128
+    }
+  },
+  {
+    "type": "COMPONENT_SET",
+    "id": "501:4388",
+    "name": "Frame 69",
+    "x": -7638,
+    "y": 11788,
+    "width": 114,
+    "height": 127.64105987548828,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=501-4388",
+    "roles": [],
+    "status": "компонент",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "assets/component-501-4388.png",
+      "width": 114,
+      "height": 128
+    }
+  },
+  {
+    "type": "COMPONENT_SET",
+    "id": "501:4393",
+    "name": "Frame 71",
+    "x": -7506,
+    "y": 11787,
+    "width": 114,
+    "height": 127.64105987548828,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=501-4393",
+    "roles": [],
+    "status": "компонент",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "assets/component-501-4393.png",
+      "width": 114,
+      "height": 128
+    }
+  },
+  {
+    "type": "COMPONENT_SET",
+    "id": "501:4398",
+    "name": "Frame 70",
+    "x": -7374,
+    "y": 11788,
+    "width": 114,
+    "height": 127.64105987548828,
+    "link": "https://www.figma.com/design/OnJ6d6ydSAZC5rMQIQikBJ/HelpDesk?node-id=501-4398",
+    "roles": [],
+    "status": "компонент",
+    "assetSourceTruncated": false,
+    "png": {
+      "file": "assets/component-501-4398.png",
+      "width": 114,
+      "height": 128
+    }
+  }
+]

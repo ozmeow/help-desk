@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="372" height="249" viewBox="0 0 372 249" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 2">
+<g id="Rectangle 37">
+<use xlink:href="#stroke0_0_75" fill="#BBF6E2"/>
+<mask id="stroke1_0_75" fill="white">
+<use xlink:href="#stroke0_0_75"/>
+</mask>
+<path d="M321.273 0H303.5V15.0177H282V27.7827H266V15.0178L30 15.0177C13.4315 15.0177 0 28.4491 0 45.0177V200.999C0 217.568 13.4315 230.999 30 230.999H59V213.429H75.5V230.999H97.5V249H115.5V230.999H342C358.569 230.999 372 217.568 372 200.999V45.0177C372 28.4492 358.569 15.0177 342 15.0177H321.273V0Z" stroke-width="2" stroke="black" mask="url(#stroke1_0_75)"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_75" d="M372 45.0177C372 28.4492 358.569 15.0177 342 15.0177H321.273V0H303.5V15.0177H282V27.7827H266V15.0178L30 15.0177C13.4315 15.0177 0 28.4491 0 45.0177V200.999C0 217.568 13.4315 230.999 30 230.999H59V213.429H75.5V230.999H97.5V249H115.5V230.999H342C358.569 230.999 372 217.568 372 200.999V45.0177Z"/>
+</defs>
+</svg>

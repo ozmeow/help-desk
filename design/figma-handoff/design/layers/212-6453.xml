@@ -1,0 +1,40 @@
+<frame id="212:6453" name="Frame 52" x="4502" y="11560" width="402" height="873">
+  <frame id="221:9233" name="Frame 63" x="15" y="378" width="372" height="142">
+    <frame id="212:6455" name="Group 7" x="0" y="0" width="372" height="142">
+      <vector id="212:6456" name="Rectangle 35" x="0" y="0" width="372" height="142" />
+    </frame>
+    <text id="221:9219" name="Добавить аккаунт" x="60" y="62" width="135" height="19" />
+    <text id="221:9224" name="Выйты из аккаунта" x="60" y="100" width="143" height="19" />
+    <frame id="221:9222" name="material-symbols-light:arrow-forward-rounded" x="327" y="61" width="20" height="20" />
+    <frame id="221:9227" name="material-symbols-light:arrow-forward-rounded" x="327" y="99" width="20" height="20" />
+    <frame id="221:9231" name="bitcoin-icons:exit-outline" x="28" y="101" width="18" height="18" />
+    <frame id="221:9229" name="bytesize:plus" x="27" y="65" width="16" height="16" />
+  </frame>
+  <instance id="212:6454" name="Group 8" x="0" y="787" width="402" height="86" />
+  <vector id="212:6457" name="Rectangle 39" x="15" y="-21" width="372" height="239" />
+  <instance id="212:6458" name="Status bar - iPhone" x="0" y="0" width="402" height="65" />
+  <instance id="212:6459" name="Индикатор iOS" x="0" y="851" width="402" height="22" />
+  <frame id="212:6460" name="Group 2" x="15" y="180" width="372" height="249">
+    <vector id="212:6461" name="Rectangle 37" x="387" y="180" width="372" height="249" />
+  </frame>
+  <ellipse id="212:6462" name="Ellipse 4" x="49" y="65" width="85" height="85" />
+  <text id="212:6463" name="Гаф Гафович" x="156" y="81" width="185" height="35" />
+  <text id="212:6464" name="Личные данные" x="73" y="218" width="119" height="19" />
+  <text id="212:6465" name="Пароль и безопасность" x="73" y="253" width="173" height="19" />
+  <text id="212:6466" name="Уведомления" x="73" y="288" width="101" height="19" />
+  <text id="212:6467" name="Язык" x="73" y="323" width="38" height="19" />
+  <text id="212:6468" name="Настройки" x="73" y="358" width="82" height="19" />
+  <frame id="212:6469" name="bytesize:bell" x="41" y="289" width="16" height="16" />
+  <frame id="212:6471" name="bytesize:lock" x="41" y="255" width="16" height="16" />
+  <frame id="212:6475" name="bytesize:settings" x="43" y="359" width="16" height="16" />
+  <frame id="212:6479" name="clarity:language-line" x="42" y="323" width="18" height="18" />
+  <frame id="212:6484" name="mdi-light:account" x="41" y="219" width="18" height="18" />
+  <frame id="212:6486" name="material-symbols-light:arrow-forward-rounded" x="342" y="224" width="20" height="20" />
+  <frame id="212:6488" name="material-symbols-light:arrow-forward-rounded" x="342" y="255" width="20" height="20" />
+  <frame id="212:6490" name="material-symbols-light:arrow-forward-rounded" x="342" y="289" width="20" height="20" />
+  <frame id="212:6492" name="material-symbols-light:arrow-forward-rounded" x="342" y="323" width="20" height="20" />
+  <frame id="212:6494" name="material-symbols-light:arrow-forward-rounded" x="342" y="358" width="20" height="20" />
+  <frame id="514:2431" name="Заявки · открытие истории" x="102" y="788" width="96" height="61" />
+  <frame id="520:3172" name="Личные данные" x="25" y="207" width="352" height="38" />
+  <frame id="520:3173" name="Пароль и безопасность" x="25" y="245" width="352" height="35" />
+</frame>

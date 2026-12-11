@@ -1,0 +1,45 @@
+<frame id="520:3249" name="Диспетчер · Личные данные" x="2906" y="14158" width="402" height="873">
+  <vector id="520:3250" name="Белая шапка" x="15" y="-33" width="372" height="201" />
+  <instance id="520:3251" name="Строка состояния iPhone" x="0" y="0" width="402" height="65" />
+  <text id="520:3265" name="Личные данные" x="63" y="77" width="276" height="31" />
+  <frame id="520:3266" name="Назад" x="20" y="66" width="42" height="44">
+    <instance id="520:3267" name="Стрелка назад" x="9" y="10" width="23" height="23" />
+  </frame>
+  <rounded-rectangle id="520:3757" name="Белая подложка таб-бара" x="0" y="787" width="402" height="86" />
+  <instance id="520:3269" name="Таб-бар · Профиль" x="0" y="787" width="393" height="86" />
+  <instance id="520:3290" name="Домашний индикатор" x="0" y="851" width="402" height="22" />
+  <frame id="520:3293" name="Данные аккаунта" x="15" y="147" width="372" height="410">
+    <frame id="520:3294" name="Фамилия" x="20" y="22" width="332" height="64">
+      <text id="520:3295" name="Фамилия" x="0" y="0" width="51" height="14" />
+      <frame id="520:3296" name="Поле · Фамилия" x="0" y="20" width="332" height="44">
+        <text id="520:3297" name="Соколова" x="14" y="12.5" width="307" height="19" />
+      </frame>
+    </frame>
+    <frame id="520:3298" name="Имя" x="20" y="102" width="332" height="64">
+      <text id="520:3299" name="Имя" x="0" y="0" width="23" height="14" />
+      <frame id="520:3300" name="Поле · Имя" x="0" y="20" width="332" height="44">
+        <text id="520:3301" name="Анна" x="14" y="12.5" width="307" height="19" />
+      </frame>
+    </frame>
+    <frame id="520:3302" name="Отчество" x="20" y="182" width="332" height="64">
+      <text id="520:3303" name="Отчество" x="0" y="0" width="54" height="14" />
+      <frame id="520:3304" name="Поле · Отчество" x="0" y="20" width="332" height="44">
+        <text id="520:3305" name="Игоревна" x="14" y="12.5" width="307" height="19" />
+      </frame>
+    </frame>
+    <frame id="520:3306" name="Редактировать ФИО" x="20" y="262" width="332" height="46">
+      <instance id="520:3307" name="Карандаш" x="86" y="15" width="16" height="16" />
+      <text id="520:3309" name="Редактировать ФИО" x="111" y="15" width="135" height="16" />
+    </frame>
+    <frame id="520:3310" name="Почта при регистрации" x="20" y="324" width="332" height="64">
+      <text id="520:3311" name="Почта при регистрации" x="0" y="0" width="131" height="14" />
+      <frame id="520:3312" name="Поле · Почта при регистрации" x="0" y="20" width="332" height="44">
+        <text id="520:3313" name="dispatcher@example.com" x="14" y="12.5" width="307" height="19" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="520:3671" name="Перейти · Домой" x="4" y="787" width="94" height="61" />
+  <frame id="520:3672" name="Перейти · Заявки" x="103" y="787" width="94" height="61" />
+  <frame id="520:3673" name="Перейти · Уведомления" x="203" y="787" width="94" height="61" />
+  <frame id="520:3674" name="Перейти · Профиль" x="304" y="787" width="94" height="61" />
+</frame>

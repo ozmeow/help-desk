@@ -1,0 +1,35 @@
+<frame id="212:6531" name="Frame 53" x="-2209" y="12600" width="402" height="873">
+  <instance id="212:6532" name="Group 8" x="0" y="787" width="402" height="86" />
+  <frame id="212:6533" name="Group 7" x="15" y="294" width="372" height="210">
+    <vector id="212:6534" name="Rectangle 35" x="15" y="294" width="372" height="210" />
+  </frame>
+  <vector id="212:6535" name="Rectangle 39" x="15" y="-21" width="372" height="201" />
+  <instance id="212:6536" name="Status bar - iPhone" x="0" y="0" width="402" height="65" />
+  <instance id="212:6537" name="Индикатор iOS" x="0" y="851" width="402" height="22" />
+  <text id="212:6538" name="Уведомления" x="124" y="81" width="153" height="35" />
+  <text id="212:6539" name="Новый комментарий администратора" x="50" y="350" width="321" height="20" />
+  <text id="212:6540" name="По Заявке № 21: “Мастер по вентиляции уже направлен на 3 этаж...”" x="35" y="381" width="343" height="30" />
+  <text id="212:6541" name="Открыть заявку →" x="269" y="436" width="104" height="14" />
+  <frame id="212:6542" name="Group 9" x="15" y="151.5" width="372" height="212.5">
+    <frame id="212:6543" name="Group 2" x="15" y="151.5" width="372" height="212.5">
+      <vector id="212:6544" name="Rectangle 37" x="387" y="151.5" width="372" height="183.5" />
+      <rounded-rectangle id="212:6545" name="Поверхность" x="35" y="195" width="10" height="10" />
+      <rounded-rectangle id="212:6546" name="Поверхность" x="35" y="354" width="10" height="10" />
+    </frame>
+    <text id="212:6547" name="Админ закрепил статус «В работе»" x="50" y="191" width="321" height="20" />
+    <text id="212:6548" name="Заявка № 21 (Кондиционер в переговорной 304 закреплена как приоритетная." x="35" y="227" width="343" height="30" />
+    <text id="212:6549" name="Открыть заявку →" x="269" y="283" width="104" height="14" />
+    <text id="212:6550" name="12 мин назад" x="35" y="284" width="66" height="12" />
+  </frame>
+  <frame id="212:6551" name="Group 10" x="15" y="466.5" width="372" height="185.5">
+    <frame id="212:6552" name="Group 2" x="15" y="466.5" width="372" height="185.5">
+      <vector id="212:6553" name="Rectangle 37" x="387" y="466.5" width="372" height="185.5" />
+    </frame>
+    <text id="212:6554" name="Заявка № 19 выполнена" x="35" y="508" width="321" height="20" />
+    <text id="212:6555" name="Статус изменён на “Решена”. Доступ по пропуску активирован." x="35" y="544" width="352" height="30" />
+    <text id="212:6556" name="Открыть заявку →" x="269" y="600" width="104" height="14" />
+    <text id="212:6557" name="30 мин назад" x="35" y="601" width="68" height="12" />
+  </frame>
+  <text id="212:6558" name="17 мин назад" x="35" y="438" width="65" height="12" />
+  <frame id="514:2429" name="Заявки · открытие истории" x="102" y="788" width="96" height="61" />
+</frame>

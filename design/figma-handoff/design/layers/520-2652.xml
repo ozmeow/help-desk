@@ -1,0 +1,45 @@
+<frame id="520:2652" name="Диспетчер · Профиль" x="4272" y="15339" width="402" height="873">
+  <frame id="520:2653" name="Frame 64" x="15" y="379" width="372" height="142">
+    <frame id="520:2654" name="Group 7" x="0" y="0" width="372" height="142">
+      <vector id="520:2655" name="Rectangle 35" x="0" y="0" width="372" height="142" />
+    </frame>
+    <text id="520:2656" name="Добавить аккаунт" x="60" y="62" width="135" height="19" />
+    <text id="520:2657" name="Выйты из аккаунта" x="60" y="100" width="143" height="19" />
+    <frame id="520:2658" name="material-symbols-light:arrow-forward-rounded" x="327" y="61" width="20" height="20" />
+    <frame id="520:2660" name="material-symbols-light:arrow-forward-rounded" x="327" y="99" width="20" height="20" />
+    <frame id="520:2662" name="bitcoin-icons:exit-outline" x="28" y="101" width="18" height="18" />
+    <frame id="520:2664" name="bytesize:plus" x="27" y="65" width="16" height="16" />
+  </frame>
+  <vector id="520:2667" name="Rectangle 39" x="15" y="-21" width="372" height="239" />
+  <instance id="520:2668" name="Status bar - iPhone" x="0" y="0" width="402" height="65" />
+  <rounded-rectangle id="520:3749" name="Белая подложка таб-бара" x="0" y="787" width="402" height="86" />
+  <instance id="520:2742" name="Таб-бар · Профиль" x="0" y="787" width="393" height="86" />
+  <instance id="520:2669" name="Индикатор iOS" x="0" y="851" width="402" height="22" />
+  <frame id="520:2670" name="Group 2" x="15" y="180" width="372" height="249">
+    <vector id="520:2671" name="Rectangle 37" x="387" y="180" width="372" height="249" />
+  </frame>
+  <ellipse id="520:2672" name="Ellipse 4" x="49" y="65" width="85" height="85" />
+  <text id="520:2673" name="Анна Соколова" x="156" y="81" width="185" height="35" />
+  <text id="520:2674" name="Личные данные" x="73" y="218" width="119" height="19" />
+  <text id="520:2675" name="Пароль и безопасность" x="73" y="253" width="173" height="19" />
+  <text id="520:2676" name="Уведомления" x="73" y="288" width="101" height="19" />
+  <text id="520:2677" name="Язык" x="73" y="323" width="38" height="19" />
+  <text id="520:2678" name="Настройки" x="73" y="358" width="82" height="19" />
+  <frame id="520:2679" name="bytesize:bell" x="41" y="289" width="16" height="16" />
+  <frame id="520:2681" name="bytesize:lock" x="41" y="255" width="16" height="16" />
+  <frame id="520:2685" name="bytesize:settings" x="43" y="359" width="16" height="16" />
+  <frame id="520:2689" name="clarity:language-line" x="42" y="323" width="18" height="18" />
+  <frame id="520:2694" name="mdi-light:account" x="41" y="219" width="18" height="18" />
+  <frame id="520:2696" name="material-symbols-light:arrow-forward-rounded" x="342" y="224" width="20" height="20" />
+  <frame id="520:2698" name="material-symbols-light:arrow-forward-rounded" x="342" y="255" width="20" height="20" />
+  <frame id="520:2700" name="material-symbols-light:arrow-forward-rounded" x="342" y="289" width="20" height="20" />
+  <frame id="520:2702" name="material-symbols-light:arrow-forward-rounded" x="342" y="323" width="20" height="20" />
+  <frame id="520:2704" name="material-symbols-light:arrow-forward-rounded" x="342" y="358" width="20" height="20" />
+  <text id="520:2741" name="Диспетчер" x="156" y="121" width="70" height="17" />
+  <frame id="520:3658" name="Личные данные" x="25" y="207" width="352" height="38" />
+  <frame id="520:3659" name="Пароль и безопасность" x="25" y="245" width="352" height="35" />
+  <frame id="520:3662" name="Перейти · Домой" x="4" y="787" width="94" height="61" />
+  <frame id="520:3663" name="Перейти · Заявки" x="103" y="787" width="94" height="61" />
+  <frame id="520:3664" name="Перейти · Уведомления" x="203" y="787" width="94" height="61" />
+  <frame id="520:3668" name="Открыть уведомления" x="25" y="280" width="352" height="35" />
+</frame>

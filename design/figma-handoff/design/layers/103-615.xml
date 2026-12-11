@@ -1,0 +1,37 @@
+<frame id="103:615" name="Frame 24" x="-2611" y="11452" width="402" height="873">
+  <frame id="221:9234" name="Frame 64" x="15" y="353" width="372" height="142">
+    <frame id="221:9235" name="Group 7" x="0" y="0" width="372" height="142">
+      <vector id="221:9236" name="Rectangle 35" x="0" y="0" width="372" height="142" />
+    </frame>
+    <text id="221:9237" name="Добавить аккаунт" x="60" y="62" width="135" height="19" />
+    <text id="221:9238" name="Выйты из аккаунта" x="60" y="100" width="143" height="19" />
+    <frame id="221:9239" name="material-symbols-light:arrow-forward-rounded" x="327" y="61" width="20" height="20" />
+    <frame id="221:9241" name="material-symbols-light:arrow-forward-rounded" x="327" y="99" width="20" height="20" />
+    <frame id="221:9243" name="bitcoin-icons:exit-outline" x="28" y="101" width="18" height="18" />
+    <frame id="221:9245" name="bytesize:plus" x="27" y="65" width="16" height="16" />
+  </frame>
+  <instance id="114:1000" name="Group 8" x="0" y="787" width="402" height="86" />
+  <vector id="103:636" name="Rectangle 39" x="15" y="-21" width="372" height="217" />
+  <instance id="103:637" name="Status bar - iPhone" x="0" y="0" width="402" height="65" />
+  <instance id="103:638" name="Индикатор iOS" x="0" y="851" width="402" height="22" />
+  <frame id="103:674" name="Group 2" x="15" y="159" width="372" height="249">
+    <vector id="103:675" name="Rectangle 37" x="387" y="159" width="372" height="249" />
+  </frame>
+  <ellipse id="104:743" name="Ellipse 4" x="49" y="65" width="85" height="85" />
+  <text id="104:744" name="Мяу Мяувовна" x="156" y="81" width="185" height="35" />
+  <text id="104:745" name="Личные данные" x="73" y="197" width="126" height="19" />
+  <text id="114:932" name="Пароль и безопасность" x="73" y="232" width="187" height="19" />
+  <text id="114:933" name="Уведомления" x="73" y="267" width="107" height="19" />
+  <text id="114:934" name="Язык" x="73" y="302" width="41" height="19" />
+  <text id="114:935" name="Настройки" x="73" y="337" width="87" height="19" />
+  <frame id="50:967" name="bytesize:bell" x="41" y="268" width="16" height="16" />
+  <frame id="50:975" name="bytesize:lock" x="41" y="234" width="16" height="16" />
+  <frame id="50:979" name="bytesize:settings" x="43" y="338" width="16" height="16" />
+  <frame id="114:936" name="clarity:language-line" x="42" y="302" width="18" height="18" />
+  <frame id="114:943" name="mdi-light:account" x="41" y="198" width="18" height="18" />
+  <frame id="114:950" name="material-symbols-light:arrow-forward-rounded" x="342" y="203" width="20" height="20" />
+  <frame id="114:964" name="material-symbols-light:arrow-forward-rounded" x="342" y="234" width="20" height="20" />
+  <frame id="114:966" name="material-symbols-light:arrow-forward-rounded" x="342" y="268" width="20" height="20" />
+  <frame id="114:968" name="material-symbols-light:arrow-forward-rounded" x="342" y="302" width="20" height="20" />
+  <frame id="114:970" name="material-symbols-light:arrow-forward-rounded" x="342" y="337" width="20" height="20" />
+</frame>

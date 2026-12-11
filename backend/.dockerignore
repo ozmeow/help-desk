@@ -1,0 +1,17 @@
+.venv
+venv
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.coverage
+htmlcov
+staticfiles
+media
+*.sqlite3
+.env
+.cursor
